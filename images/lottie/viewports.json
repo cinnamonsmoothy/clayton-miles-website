@@ -1,0 +1,30 @@
+{
+  "healthcare": {
+    "viewBox": "22.5 30.83 452.5 435.0",
+    "aspectRatio": 1.0402
+  },
+  "childrens-residential-care": {
+    "viewBox": "0 7.9 660 340.1",
+    "aspectRatio": 1.9406
+  },
+  "social-care": {
+    "viewBox": "0 15.83 500 320.0",
+    "aspectRatio": 1.5625
+  },
+  "hospitality": {
+    "viewBox": "10.0 226.67 990.0 741.67",
+    "aspectRatio": 1.3348
+  },
+  "engineering": {
+    "viewBox": "0 10.23 974 699.66",
+    "aspectRatio": 1.3921
+  },
+  "admin-hr": {
+    "viewBox": "19.6 7.4 798.0 725.2",
+    "aspectRatio": 1.1004
+  },
+  "automotive": {
+    "viewBox": "33.33 269.33 760.0 230.67",
+    "aspectRatio": 3.2948
+  }
+}

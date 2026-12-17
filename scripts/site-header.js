@@ -31,38 +31,26 @@ class ClaytonMilesHeader extends HTMLElement {
         const sectors = [
             {
                 name: 'Healthcare',
-                page: 'healthcare-recruitment',
-                roles: ['Registered Nurse', 'Healthcare Assistant', 'Clinical Lead', 'Mental Health Nurse', 'Community Nurse', 'Practice Nurse', 'Nurse Practitioner', 'Theatre Nurse', 'Scrub Nurse', 'Recovery Nurse', 'ICU Nurse', 'A&E Nurse', 'Paediatric Nurse', 'Midwife', 'Occupational Therapist', 'Physiotherapist', 'Radiographer', 'Pharmacist', 'Pharmacy Technician', 'Clinical Services Manager']
+                page: 'healthcare-recruitment'
             },
-            { name: 'Children’s Residential Care', page: 'childrens-residential-care-recruitment', roles: ['Children’s Home Manager', 'Deputy Home Manager', 'Residential Support Worker', 'Senior Residential Support Worker', 'Team Leader', 'Waking Night Support Worker', 'Children’s Social Worker', 'Responsible Individual', 'Therapeutic Support Worker'] },
-            { name: 'Adult Social Care & Care Homes', page: 'social-care-recruitment', roles: ['Care Home Manager', 'Deputy Care Home Manager', 'Registered Manager', 'Nursing Home Manager', 'Care Assistant', 'Senior Care Assistant', 'Support Worker', 'Care Coordinator', 'Domiciliary Care Manager', 'Live-in Carer', 'Complex Care Support Worker', 'Activities Coordinator'] },
-            { name: 'Hospitality', page: 'hospitality-recruitment', roles: ['Chef'] },
-            { name: 'Engineering', page: 'engineering-recruitment', roles: ['Maintenance Engineer'] },
-            { name: 'Logistics & Transport', page: 'logistics-transport-recruitment', roles: ['HGV Driver', 'Class 1 HGV Driver', 'Class 2 HGV Driver', 'Delivery Driver', 'Warehouse Operative', 'Picker & Packer', 'Forklift Driver', 'Warehouse Supervisor', 'Warehouse Manager', 'Transport Planner', 'Logistics Coordinator', 'Fleet Manager'] },
+            { name: 'Children’s Residential Care', page: 'childrens-residential-care-recruitment' },
+            { name: 'Adult Social Care & Care Homes', page: 'social-care-recruitment' },
+            { name: 'Hospitality', page: 'hospitality-recruitment' },
+            { name: 'Engineering', page: 'engineering-recruitment' },
+            { name: 'Logistics & Transport', page: 'logistics-transport-recruitment' },
             {
                 name: 'Admin & HR',
-                page: 'admin-hr-recruitment.html',
-                roles: ['Administrator', 'Administrative Assistant', 'Office Administrator', 'Office Manager', 'Receptionist', 'Personal Assistant', 'Executive Assistant', 'Data Entry Clerk', 'Customer Service Administrator', 'Operations Administrator', 'Compliance Administrator', 'Contracts Administrator', 'Sales Administrator', 'HR Administrator', 'HR Coordinator', 'HR Advisor', 'HR Manager', 'HR Business Partner', 'Recruitment Coordinator', 'Talent Acquisition Specialist', 'Payroll Administrator', 'Learning & Development Coordinator', 'Medical Receptionist', 'GP Receptionist', 'Medical Administrator', 'Medical Secretary', 'Clinical Coder', 'Medical Summariser', 'Patient Services Advisor', 'Care Navigator', 'Referral Coordinator', 'Booking Coordinator', 'Ward Clerk', 'Health Records Clerk', 'Practice Manager']
+                page: 'admin-hr-recruitment.html'
             },
-            { name: 'Automotive', page: 'automotive-recruitment', roles: ['Vehicle Technician'] },
-            { name: 'Art & Galleries', page: 'art-gallery-recruitment', roles: ['Art Consultant', 'Gallery Assistant', 'Gallery Manager'] }
+            { name: 'Automotive', page: 'automotive-recruitment' },
+            { name: 'Art & Galleries', page: 'art-gallery-recruitment' }
         ];
 
-        const rolePages = {};
-        const roleHref = (role, sector) => rolePages[role] || `role-recruitment.html?title=${encodeURIComponent(role)}&sector=${encodeURIComponent(sector)}`;
         const chevron = `<svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>`;
-        const sectorItems = prefix => sectors.map(({ name, page }, index) => `
+        const sectorItems = () => sectors.map(({ name, page }) => `
             <li class="sector-menu-item">
-                ${page
-                    ? `<a class="sector-menu-toggle" href="${page}" aria-expanded="false" aria-controls="${prefix}-role-${index}"><span>${name}</span><span aria-hidden="true">→</span></a>`
-                    : `<button class="sector-menu-toggle" type="button" aria-expanded="false" aria-controls="${prefix}-role-${index}"><span>${name}</span><span aria-hidden="true">→</span></button>`}
+                <a class="sector-menu-toggle" href="${page}"><span>${name}</span></a>
             </li>`).join('');
-        const roleItems = prefix => sectors.map(({ name, roles }, index) => `
-            <div class="role-menu" id="${prefix}-role-${index}">
-                <div class="role-link-grid">
-                    ${roles.map(role => `<a href="${roleHref(role, name)}"><span>${role}</span></a>`).join('')}
-                </div>
-            </div>`).join('');
 
         const hireMenu = prefix => `
             <div class="mega-menu mega-menu-hire" id="${prefix}-hire-menu">
@@ -75,11 +63,7 @@ class ClaytonMilesHeader extends HTMLElement {
                     </div>
                     <div class="menu-level menu-level-sectors" id="${prefix}-sector-list">
                         <p class="mega-menu-label">Sectors</p>
-                        <ul class="sector-menu-grid">${sectorItems(prefix)}</ul>
-                    </div>
-                    <div class="menu-level menu-level-roles">
-                        <p class="mega-menu-label">Job titles</p>
-                        ${roleItems(prefix)}
+                        <ul class="sector-menu-grid">${sectorItems()}</ul>
                     </div>
                 </div>
             </div>`;
@@ -231,13 +215,8 @@ class ClaytonMilesHeader extends HTMLElement {
 
         const resetHireMenu = menu => {
             if (!menu) return;
-            menu.classList.remove('is-sector-open', 'has-active-role');
+            menu.classList.remove('is-sector-open');
             menu.querySelector('.menu-level-current')?.setAttribute('aria-expanded', 'false');
-            menu.querySelectorAll('.sector-menu-item').forEach(item => {
-                item.classList.remove('is-active');
-                item.querySelector('.sector-menu-toggle').setAttribute('aria-expanded', 'false');
-            });
-            menu.querySelectorAll('.role-menu').forEach(role => role.classList.remove('is-active'));
         };
 
         const closeDesktopMenus = () => desktopItems.forEach(item => {
@@ -309,29 +288,6 @@ class ClaytonMilesHeader extends HTMLElement {
                 const clearLowerLevels = () => resetHireMenu(menu);
                 link.addEventListener('mouseenter', clearLowerLevels);
                 link.addEventListener('focus', clearLowerLevels);
-            });
-        });
-
-        this.querySelectorAll('.sector-menu-toggle').forEach(toggle => {
-            const activateRole = () => {
-                const item = toggle.closest('.sector-menu-item');
-                const menu = item.closest('.mega-menu');
-                menu.classList.add('is-sector-open', 'has-active-role');
-                menu.querySelector('.menu-level-current').setAttribute('aria-expanded', 'true');
-                const items = [...menu.querySelectorAll('.sector-menu-item')];
-                const index = items.indexOf(item);
-                items.forEach((other, otherIndex) => {
-                    const active = otherIndex === index;
-                    other.classList.toggle('is-active', active);
-                    other.querySelector('.sector-menu-toggle').setAttribute('aria-expanded', String(active));
-                });
-                menu.querySelectorAll('.role-menu').forEach((role, roleIndex) => role.classList.toggle('is-active', roleIndex === index));
-            };
-            toggle.addEventListener('mouseenter', activateRole);
-            toggle.addEventListener('focus', activateRole);
-            toggle.addEventListener('click', event => {
-                event.stopPropagation();
-                activateRole();
             });
         });
 

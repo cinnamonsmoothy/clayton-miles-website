@@ -6141,7 +6141,7 @@ body {
 
 /* Left-to-right mega-menu hierarchy */
 .home-page .mega-menu-hierarchy {
-    grid-template-columns: clamp(210px, 19vw, 270px) clamp(250px, 22vw, 310px) minmax(0, 1fr);
+    grid-template-columns: clamp(210px, 25vw, 300px) minmax(0, 1fr);
     gap: 0;
 }
 
@@ -6214,13 +6214,8 @@ body {
 }
 
 .home-page .mega-menu-hierarchy .sector-menu-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0;
-}
-
-.home-page .mega-menu-hierarchy .sector-menu-toggle > span:last-child {
-    font-size: 0.9rem;
-    font-weight: 500;
 }
 
 .home-page .menu-level-roles .role-menu {
@@ -7074,6 +7069,14 @@ body {
     display: grid;
 }
 
+.home-page.hgv-page .sector-role-copy {
+    margin: 0 0 20px;
+    color: var(--hgv-ink);
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+.home-page.hgv-page .hgv-role-links span,
 .home-page.hgv-page .hgv-role-links a {
     min-height: 47px;
     padding: 12px 0;
@@ -7616,6 +7619,26 @@ body {
     height: auto;
     display: block;
     transform: translateX(1%);
+}
+
+.home-page.logistics-page .sector-animation {
+    position: relative;
+    width: 100%;
+    aspect-ratio: var(--animation-aspect, 1);
+}
+
+.home-page.logistics-page .sector-animation > svg,
+.home-page.logistics-page .sector-animation .sector-animation-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: none;
+}
+
+.sector-animation.is-ready .sector-animation-poster {
+    visibility: hidden;
 }
 
 /* Art & Galleries landing page: keep the supplied portrait line art composed cleanly. */
@@ -8211,4 +8234,34 @@ body {
         width: 36px;
         height: 36px;
     }
+}
+
+@media (max-width: 900px) {
+    .home-page .mobile-nav .mega-menu-hierarchy .sector-menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Fit the original GIF artwork to its visible bounds without altering the files. */
+.home-page.logistics-page .sector-gif-animation {
+    position: relative;
+    width: 100%;
+    aspect-ratio: var(--animation-aspect);
+    overflow: hidden;
+}
+
+.home-page.logistics-page .logistics-intro-art .sector-gif-animation img {
+    position: absolute;
+    inset: auto;
+    left: var(--animation-left);
+    top: var(--animation-top);
+    width: var(--animation-width);
+    height: auto;
+    max-width: none;
+    max-height: none;
+    transform: none;
+}
+
+.home-page.art-gallery-page .art-line-art {
+    padding-top: 0;
 }
