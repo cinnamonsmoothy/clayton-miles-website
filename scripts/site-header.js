@@ -47,9 +47,11 @@ class ClaytonMilesHeader extends HTMLElement {
         ];
 
         const chevron = `<svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>`;
-        const sectorItems = () => sectors.map(({ name, page }) => `
-            <li class="sector-menu-item">
-                <a class="sector-menu-toggle" href="${page}"><span>${name}</span></a>
+        const managerLink = '<a href="registered-manager-recruitment">Registered Manager recruitment</a>';
+        const sectorItems = prefix => sectors.map(({ name, page }) => `
+            <li class="sector-menu-item${page === 'childrens-residential-care-recruitment' ? ' sector-has-children' : ''}">
+                <div class="sector-menu-row"><a class="sector-menu-toggle" href="${page}"><span>${name}</span></a>${page === 'childrens-residential-care-recruitment' ? `<button class="sector-child-toggle" type="button" aria-label="Show Children's Residential Care services" aria-expanded="false" aria-controls="${prefix}-manager-menu">${chevron}</button>` : ''}</div>
+                ${prefix === 'mobile' && page === 'childrens-residential-care-recruitment' ? `<ul class="sector-child-links" id="mobile-manager-menu" hidden><li>${managerLink}</li></ul>` : ''}
             </li>`).join('');
 
         const hireMenu = prefix => prefix === 'mobile' ? `
@@ -57,10 +59,9 @@ class ClaytonMilesHeader extends HTMLElement {
                 <div class="mobile-hire-content">
                     <p class="mobile-hire-heading">Sectors</p>
                     <p class="mobile-hire-description">Choose your sector to find the right people.</p>
-                    <ul class="mobile-hire-sectors">${sectorItems()}</ul>
+                    <ul class="mobile-hire-sectors">${sectorItems(prefix)}</ul>
                     <p class="mobile-hire-subheading">Explore staffing options</p>
                     <div class="mobile-hire-options">
-                        <a href="registered-manager-recruitment">Registered Manager recruitment · £495</a>
                         <a href="staffing-solutions.html?type=permanent">Permanent staff</a>
                         <a href="staffing-solutions.html?type=temporary">Temporary staff</a>
                     </div>
@@ -72,13 +73,16 @@ class ClaytonMilesHeader extends HTMLElement {
                     <div class="menu-level menu-level-primary">
                         <p class="mega-menu-label">Hire staff</p>
                         <button class="menu-level-current" type="button" aria-expanded="false" aria-controls="${prefix}-sector-list">Sectors <span aria-hidden="true">→</span></button>
-                        <a href="registered-manager-recruitment"><span>Registered Manager recruitment · £495</span></a>
                         <a href="staffing-solutions.html?type=permanent"><span>Permanent staffing solutions</span></a>
                         <a href="staffing-solutions.html?type=temporary"><span>Temporary staffing solutions</span></a>
                     </div>
                     <div class="menu-level menu-level-sectors" id="${prefix}-sector-list">
                         <p class="mega-menu-label">Sectors</p>
-                        <ul class="sector-menu-grid">${sectorItems()}</ul>
+                        <ul class="sector-menu-grid">${sectorItems(prefix)}</ul>
+                    </div>
+                    <div class="menu-level menu-level-roles" id="desktop-manager-menu">
+                        <p class="mega-menu-label">Children’s Residential Care</p>
+                        <div class="role-menu is-active">${managerLink}</div>
                     </div>
                 </div>
             </div>`;
@@ -233,6 +237,9 @@ class ClaytonMilesHeader extends HTMLElement {
         const resetHireMenu = menu => {
             if (!menu) return;
             menu.classList.remove('is-sector-open');
+            menu.classList.remove('has-active-role');
+            menu.querySelectorAll('.sector-child-toggle').forEach(button => button.setAttribute('aria-expanded', 'false'));
+            menu.querySelectorAll('.sector-child-links').forEach(list => { list.hidden = true; });
             menu.querySelector('.menu-level-current')?.setAttribute('aria-expanded', 'false');
         };
 
@@ -303,6 +310,26 @@ class ClaytonMilesHeader extends HTMLElement {
                 });
                 setMenu(item, open);
             });
+        });
+
+        this.querySelectorAll('.sector-has-children').forEach(item => {
+            const button = item.querySelector('.sector-child-toggle');
+            const menu = item.closest('.mega-menu-hire');
+            const list = item.querySelector('.sector-child-links');
+            const setChildren = open => {
+                button.setAttribute('aria-expanded', String(open));
+                if (list) list.hidden = !open;
+                else menu.classList.toggle('has-active-role', open);
+            };
+            if (!list) {
+                item.addEventListener('mouseenter', () => setChildren(true));
+                item.addEventListener('focusin', () => setChildren(true));
+                menu.querySelectorAll('.sector-menu-item:not(.sector-has-children)').forEach(other => {
+                    other.addEventListener('mouseenter', () => setChildren(false));
+                    other.addEventListener('focusin', () => setChildren(false));
+                });
+            }
+            button.addEventListener('click', () => setChildren(button.getAttribute('aria-expanded') !== 'true'));
         });
 
         this.querySelectorAll('.mega-menu-hire').forEach(menu => {

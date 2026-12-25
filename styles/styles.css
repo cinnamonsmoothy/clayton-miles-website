@@ -6250,6 +6250,27 @@ body {
     }
 }
 
+/* Children's Residential Care opens its own service level. */
+.home-page .sector-menu-row { display:flex; align-items:center; gap:8px; }
+.home-page .sector-menu-row > a { flex:1; min-width:0; }
+.home-page .sector-child-toggle {
+    display:grid; place-items:center; flex-shrink:0; width:40px; height:40px;
+    padding:12px; border:0; border-radius:8px; background:transparent;
+    color:inherit; cursor:pointer;
+}
+.home-page .sector-child-toggle svg { width:12px; height:8px; fill:none; stroke:currentColor; stroke-width:1.5; transform:rotate(-90deg); }
+.home-page .sector-child-toggle:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+@media(min-width:901px) {
+    .home-page .mega-menu-hire .mega-menu-hierarchy { grid-template-columns: minmax(180px, .8fr) minmax(260px, 1fr) minmax(220px, 1fr); }
+    .home-page .mega-menu-hire .sector-menu-grid { grid-template-columns:1fr; }
+}
+@media(max-width:900px) {
+    .home-page .mobile-nav .sector-child-toggle { color:#fff; background:#242424; }
+    .home-page .mobile-nav .sector-child-toggle[aria-expanded="true"] svg { transform:none; }
+    .home-page .mobile-nav .sector-child-links { margin:8px 0 12px 14px; padding:0 0 0 14px; border-left:1px solid #555; list-style:none; }
+    .home-page .mobile-nav .sector-child-links a { display:block; padding:12px; color:#fff; font-size:.82rem; line-height:1.5; text-decoration:none; }
+}
+
 /* Left-to-right mega-menu hierarchy */
 .home-page .mega-menu-hierarchy {
     grid-template-columns: clamp(210px, 25vw, 300px) minmax(0, 1fr);

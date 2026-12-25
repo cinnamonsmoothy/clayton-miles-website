@@ -1882,6 +1882,20 @@ html {
 .rm-page .home-hero .rm-breadcrumb { position:absolute; top:var(--hero-breadcrumb-top,110px); left:24px; right:24px; justify-content:center; gap:8px; margin:0; font-size:.72rem; font-weight:600; color:rgba(255,255,255,.48); }
 .rm-page .home-hero .rm-breadcrumb a { color:rgba(255,255,255,.72); }
 .rm-page .home-hero .rm-breadcrumb a:hover { color:#fff; }
+@media(max-width:900px) {
+    /* Reserve space for wrapped breadcrumbs above the mobile hero heading. */
+    .rm-page .home-hero { display:flex; flex-direction:column; }
+    .rm-page .home-hero .rm-breadcrumb {
+        position:static;
+        padding:110px 24px 0;
+        flex-shrink:0;
+    }
+    .rm-page .home-hero .hero-grid {
+        flex:1;
+        min-height:0;
+        padding-top:28px;
+    }
+}
 .rm-page .rm-intro .section-heading { margin-bottom:0; }
 .rm-page .rm-intro .section-heading h2 { text-wrap:balance; }
 .rm-process-banner { background:#111; color:#fff; padding:110px 0; }
