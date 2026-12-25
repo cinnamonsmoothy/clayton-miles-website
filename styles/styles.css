@@ -1,3 +1,114 @@
+/* Persistent, thumb-friendly mobile contact actions. */
+.mobile-contact-bar {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    html {
+        scroll-padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    }
+
+    body:has(.mobile-contact-bar) {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .mobile-contact-bar {
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 900;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        box-shadow: 0 -4px 20px rgb(0 0 0 / 12%);
+        transition: transform 180ms ease, visibility 180ms;
+    }
+
+    .mobile-contact-bar.is-scroll-hidden {
+        transform: translateY(100%);
+        visibility: hidden;
+        pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .mobile-contact-bar {
+            transition: none;
+        }
+    }
+
+    .mobile-contact-bar a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        min-height: calc(64px + env(safe-area-inset-bottom, 0px));
+        box-sizing: border-box;
+        padding: 12px 8px calc(12px + env(safe-area-inset-bottom, 0px));
+        font: 700 14px/1.3 'Plus Jakarta Sans', sans-serif;
+        text-decoration: none;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+
+    .mobile-contact-bar .mobile-contact-bar-whatsapp {
+        background: #111111;
+        color: #ffffff;
+    }
+
+    .mobile-contact-bar .mobile-contact-bar-email {
+        background: #ffffff;
+        color: #111111;
+        box-shadow: inset 0 1px 0 #e5e5e5;
+    }
+
+    .mobile-contact-label {
+        display: grid;
+        gap: 3px;
+    }
+
+    .mobile-contact-online {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 10px;
+        font-weight: 500;
+        line-height: 1;
+        letter-spacing: 0.03em;
+    }
+
+    .mobile-contact-online > span {
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: currentColor;
+        box-shadow: 0 0 0 2px rgb(255 255 255 / 18%);
+    }
+
+    .mobile-contact-bar svg {
+        width: 23px;
+        height: 23px;
+        flex-shrink: 0;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    .mobile-contact-bar a:focus-visible {
+        outline: 3px solid #ffffff;
+        outline-offset: -5px;
+        box-shadow: inset 0 0 0 6px #111111;
+    }
+
+    .mobile-contact-bar .mobile-whatsapp-icon {
+        fill: currentColor;
+        stroke: none;
+    }
+
+    .mobile-contact-bar a:active {
+        filter: brightness(0.9);
+    }
+}
+
 /* General Styles */
 html {
     overflow-x: hidden;
@@ -8264,4 +8375,343 @@ body {
 
 .home-page.art-gallery-page .art-line-art {
     padding-top: 0;
+}
+
+/* Consistent, full-width typography for sector hero headings. */
+.home-page.sector-landing-page.logistics-page .hgv-hero-inner {
+    width: calc(100% - 40px);
+    max-width: 1600px;
+}
+.home-page.sector-landing-page.logistics-page .hgv-hero h1 {
+    width: 100%;
+    max-width: none;
+    font-size: clamp(2.25rem, 5.2vw, 5rem);
+    line-height: 1.14;
+}
+.home-page.sector-landing-page.logistics-page .logistics-hero-line {
+    white-space: normal;
+}
+.home-page.sector-landing-page .hero-role-slot {
+    display: inline-grid;
+    vertical-align: top;
+}
+.home-page.sector-landing-page .hero-role-slot > span {
+    grid-area: 1 / 1;
+    font: inherit;
+    letter-spacing: inherit;
+    word-spacing: inherit;
+}
+.home-page.sector-landing-page .hero-role-measure {
+    visibility: hidden;
+    pointer-events: none;
+}
+@media (max-width: 900px) {
+    .home-page.sector-landing-page.logistics-page .hgv-hero h1 {
+        font-size: clamp(2rem, 9vw, 4.5rem);
+    }
+    .home-page.sector-landing-page.logistics-page .logistics-hero-line-three {
+        display: block;
+        min-height: 0;
+        margin-top: 0.16em;
+    }
+    .home-page.sector-landing-page .hero-role-slot {
+        display: grid;
+        width: 100%;
+        min-width: 0;
+    }
+    .home-page.sector-landing-page .hero-role-slot > span {
+        display: block;
+        min-width: 0;
+        white-space: normal;
+    }
+}
+
+/* Four fitted lines inside a single mobile viewport. */
+.home-page.sector-landing-page .fitted-sector-heading .logistics-hero-line-four {
+    color: #989893;
+}
+@media (max-width: 900px) {
+    .home-page.sector-landing-page > site-header {
+        height: 0;
+        flex-shrink: 0;
+    }
+
+    .home-page.sector-landing-page.logistics-page .hgv-hero {
+        position: relative;
+        height: 100svh;
+        min-height: 0;
+        padding: calc(var(--hero-header-height, 80px) + max(60px, env(safe-area-inset-bottom))) 0 max(60px, env(safe-area-inset-bottom));
+        align-items: center;
+    }
+    .home-page.sector-landing-page.logistics-page .hgv-hero-inner {
+        padding: 0;
+    }
+    .home-page.sector-landing-page .hgv-breadcrumb {
+        display: flex;
+        position: absolute;
+        top: var(--hero-breadcrumb-top, 110px);
+        left: 20px;
+        right: 20px;
+        margin: 0;
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+    .home-page.sector-landing-page.logistics-page .fitted-sector-heading {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(10px, 1.5svh, 14px);
+    }
+    .home-page.sector-landing-page.logistics-page .fitted-sector-heading > .logistics-hero-line {
+        display: block;
+        width: 100%;
+        font-size: var(--fit-font, 8vw);
+        line-height: 1;
+        text-box-trim: trim-both;
+        text-box-edge: cap text;
+        white-space: nowrap;
+        margin: 0;
+        min-height: 0;
+    }
+    .home-page.sector-landing-page .fitted-sector-heading .hero-role-slot {
+        font-size: inherit;
+        line-height: inherit;
+    }
+    .home-page.sector-landing-page .fitted-sector-heading .hero-role-slot > span {
+        white-space: nowrap;
+        text-box-trim: trim-both;
+        text-box-edge: cap text;
+    }
+    .home-page.sector-landing-page .hgv-hero-inner > p {
+        margin-top: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .home-page.sector-landing-page .hgv-hero .hero-actions {
+        margin-top: 22px;
+        width: 100%;
+    }
+    .home-page.sector-landing-page .hgv-hero .hero-hire-cta {
+        width: 100%;
+        font-size: 12px;
+        padding: 12px 36px;
+    }
+}
+
+/* Shared fitted desktop heroes for all sector pages. */
+@media (min-width: 901px) {
+    .home-page.sector-landing-page > site-header {
+        height: 0;
+        flex-shrink: 0;
+    }
+    .home-page.sector-landing-page.logistics-page .hgv-hero {
+        position: relative;
+        height: max(800px, 100svh);
+        min-height: 0;
+        padding: calc(var(--hero-header-height, 100px) + 60px) 0 60px;
+        align-items: center;
+    }
+    .home-page.sector-landing-page.logistics-page .hgv-hero-inner {
+        width: calc(100% - 96px);
+        max-width: 1600px;
+        padding: 0;
+    }
+    .home-page.sector-landing-page .hgv-breadcrumb {
+        position: absolute;
+        top: var(--hero-breadcrumb-top, 130px);
+        left: 48px;
+        right: 48px;
+        margin: 0;
+    }
+    .home-page.sector-landing-page.logistics-page .hgv-hero h1.fitted-sector-heading {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 80%;
+        max-width: 1000px;
+    }
+    .home-page.sector-landing-page.logistics-page .fitted-sector-heading > .logistics-hero-line {
+        display: block;
+        width: 100%;
+        font-size: var(--fit-font, 5vw);
+        line-height: 1;
+        text-box-trim: trim-both;
+        text-box-edge: cap text;
+        white-space: nowrap;
+        margin: 0;
+        min-height: 0;
+    }
+    .home-page.sector-landing-page .fitted-sector-heading .hero-role-slot {
+        display: grid;
+        width: 100%;
+        font-size: inherit;
+        line-height: inherit;
+    }
+    .home-page.sector-landing-page .fitted-sector-heading .hero-role-slot > span {
+        white-space: nowrap;
+        text-box-trim: trim-both;
+        text-box-edge: cap text;
+    }
+    .home-page.sector-landing-page .hgv-hero-inner > p {
+        margin-top: 28px;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+    .home-page.sector-landing-page .hgv-hero .hero-actions {
+        margin-top: 28px;
+        width: auto;
+        max-width: 100%;
+    }
+    .home-page.sector-landing-page .hgv-hero .hero-hire-cta {
+        min-height: 68px;
+        width: fit-content;
+        min-width: 0;
+        max-width: 560px;
+        flex: none;
+        padding: 20px 52px;
+        font-size: 1.05rem;
+    }
+    .home-page.sector-landing-page .hgv-hero .hero-hire-cta .cta-bolt {
+        left: 28px;
+        width: 23px;
+        height: 23px;
+    }
+}
+
+/* Mobile navigation occupies the entire viewport, with its own scroll area. */
+@media (max-width: 900px) {
+    html.mobile-menu-open,
+    html.mobile-menu-open body {
+        overflow: hidden;
+    }
+    .home-page .site-header.is-mobile-menu-open {
+        position: fixed;
+        inset: 0;
+        height: 100dvh;
+        width: 100%;
+        z-index: 4000;
+        background: #111111;
+        transform: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+    .home-page .site-header.is-mobile-menu-open .mobile-nav {
+        position: absolute;
+        inset: var(--mobile-menu-top, 80px) 0 0;
+        height: auto;
+        max-height: none;
+        padding: 12px 24px max(28px, env(safe-area-inset-bottom));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        background: #111111;
+    }
+    .home-page .site-header.is-mobile-menu-open .mobile-nav-actions {
+        padding-top: 0;
+    }
+    .home-page .site-header.is-mobile-menu-open .mobile-nav .header-menu-trigger,
+    .home-page .site-header.is-mobile-menu-open .mobile-nav > .mobile-nav-actions > .header-text-link {
+        min-height: 72px;
+        font-size: 1.15rem;
+    }
+    .home-page .site-header.is-mobile-menu-open .burger {
+        min-width: 44px;
+        min-height: 44px;
+    }
+}
+
+/* Direct sector choices make the mobile hiring menu a single step. */
+@media (max-width: 900px) {
+    .home-page .mobile-nav .mobile-hire-panel {
+        margin: 0 0 16px;
+        border-radius: 16px;
+        background: #191919;
+        color: #ffffff;
+    }
+    .mobile-hire-content {
+        padding: 22px 16px 16px;
+    }
+    .mobile-hire-heading {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+    }
+    .mobile-hire-description {
+        margin: 6px 0 18px;
+        color: #b5b5b5;
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+    .mobile-hire-sectors {
+        display: grid;
+        gap: 6px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .home-page .mobile-nav .mobile-hire-sectors .sector-menu-item {
+        margin: 0;
+        border: 0;
+    }
+    .home-page .mobile-nav .mobile-hire-sectors .sector-menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: 52px;
+        padding: 12px 14px;
+        border-radius: 10px;
+        background: #242424;
+        color: #ffffff;
+        font-size: 0.86rem;
+        line-height: 1.45;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    .mobile-hire-sectors .sector-menu-toggle::after {
+        content: none;
+    }
+    .mobile-hire-subheading {
+        margin: 22px 0 10px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: #b5b5b5;
+    }
+    .mobile-hire-options {
+        display: grid;
+        gap: 8px;
+    }
+    .home-page .mobile-hire-options a,
+    .home-page .mobile-hire-help {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        min-height: 50px;
+        padding: 12px 14px;
+        border: 1px solid #444444;
+        background: #242424;
+        color: #ffffff;
+        border-radius: 10px;
+        font-size: 0.82rem;
+        line-height: 1.5;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    .home-page .mobile-hire-help {
+        margin-top: 16px;
+        background: #303030;
+        border-color: #555555;
+        color: #ffffff;
+    }
+    .home-page .mobile-hire-content a:focus-visible {
+        outline: 2px solid #ffffff;
+        outline-offset: 2px;
+    }
+    .home-page .mobile-hire-sectors a:active,
+    .home-page .mobile-hire-options a:active {
+        background: #383838;
+    }
 }

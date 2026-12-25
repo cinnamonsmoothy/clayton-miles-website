@@ -137,11 +137,7 @@
                 <nav class="hgv-breadcrumb" aria-label="Breadcrumb">
                     <a href="/">Home</a><span aria-hidden="true">/</span><span>Logistics &amp; Transport Recruitment</span>
                 </nav>
-                <h1 id="logistics-page-title">
-                    <span class="logistics-hero-line logistics-hero-line-one">Logistics recruitment agency.</span>
-                    <span class="logistics-hero-line logistics-hero-line-two">We find you the right</span>
-                    <span class="logistics-hero-line logistics-hero-line-three"><span class="logistics-dynamic-role" id="logistics-rotating-role">HGV Drivers</span></span>
-                </h1>
+                <h1 id="logistics-page-title" class="fitted-sector-heading"><span class="logistics-hero-line logistics-hero-line-one">Logistics &amp; Transport</span><span class="logistics-hero-line logistics-hero-line-two">Recruitment agency</span><span class="logistics-hero-line logistics-hero-line-three">Finding</span><span class="logistics-hero-line logistics-hero-line-four"><span class="logistics-dynamic-role" data-rotating-roles="HGV Drivers|Warehouse Operatives|Transport Planners|Logistics Coordinators|Forklift Drivers|Warehouse Managers">HGV Drivers</span></span></h1>
                 <p>Hire drivers, warehouse professionals, planners, coordinators and operational leaders for permanent positions, planned cover and urgent requirements.</p>
                 <div class="hero-actions">
                     <a class="button button-light hero-hire-cta" href="contact.html?type=hire&amp;sector=logistics-transport"><span class="cta-bolt" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 8-12h-6z"/></svg></span><span>Find Your Logistics Staff Within 48 Hours</span></a>
@@ -393,29 +389,6 @@
 
     <site-footer></site-footer>
 
-    <script>
-        const rotatingRole = document.getElementById('logistics-rotating-role');
-        const logisticsRoles = ['HGV Drivers', 'Warehouse Operatives', 'Transport Planners', 'Logistics Coordinators', 'Forklift Drivers', 'Warehouse Managers'];
-        let logisticsRoleIndex = 0;
-
-        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            window.setInterval(() => {
-                rotatingRole.classList.add('is-changing');
-                window.setTimeout(() => {
-                    logisticsRoleIndex = (logisticsRoleIndex + 1) % logisticsRoles.length;
-                    rotatingRole.textContent = logisticsRoles[logisticsRoleIndex];
-                    rotatingRole.classList.remove('is-changing');
-                }, 240);
-            }, 1800);
-        }
-
-        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('reveal-ready');
-            const observer = new IntersectionObserver(entries => {
-                entries.forEach(entry => entry.target.classList.toggle('is-visible', entry.isIntersecting));
-            }, { threshold: 0.1 });
-            document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
-        }
-    </script>
+    <script src="scripts/sector-pages.js" defer></script>
 </body>
 </html>

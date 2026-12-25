@@ -52,12 +52,27 @@ class ClaytonMilesHeader extends HTMLElement {
                 <a class="sector-menu-toggle" href="${page}"><span>${name}</span></a>
             </li>`).join('');
 
-        const hireMenu = prefix => `
+        const hireMenu = prefix => prefix === 'mobile' ? `
+            <div class="mega-menu mega-menu-hire mobile-hire-panel" id="mobile-hire-menu">
+                <div class="mobile-hire-content">
+                    <p class="mobile-hire-heading">Sectors</p>
+                    <p class="mobile-hire-description">Choose your sector to find the right people.</p>
+                    <ul class="mobile-hire-sectors">${sectorItems()}</ul>
+                    <p class="mobile-hire-subheading">Explore staffing options</p>
+                    <div class="mobile-hire-options">
+                        <a href="registered-manager-recruitment">Registered Manager recruitment · £495</a>
+                        <a href="staffing-solutions.html?type=permanent">Permanent staff</a>
+                        <a href="staffing-solutions.html?type=temporary">Temporary staff</a>
+                    </div>
+                    <a class="mobile-hire-help" href="contact.html?type=hire">Not sure? Talk to our team</a>
+                </div>
+            </div>` : `
             <div class="mega-menu mega-menu-hire" id="${prefix}-hire-menu">
                 <div class="mega-menu-inner mega-menu-hierarchy">
                     <div class="menu-level menu-level-primary">
                         <p class="mega-menu-label">Hire staff</p>
                         <button class="menu-level-current" type="button" aria-expanded="false" aria-controls="${prefix}-sector-list">Sectors <span aria-hidden="true">→</span></button>
+                        <a href="registered-manager-recruitment"><span>Registered Manager recruitment · £495</span></a>
                         <a href="staffing-solutions.html?type=permanent"><span>Permanent staffing solutions</span></a>
                         <a href="staffing-solutions.html?type=temporary"><span>Temporary staffing solutions</span></a>
                     </div>
@@ -139,6 +154,7 @@ class ClaytonMilesHeader extends HTMLElement {
                 ['/#sectors', 'index.html#sectors'],
                 ['healthcare-recruitment', 'healthcare-recruitment.html'],
                 ['childrens-residential-care-recruitment', 'childrens-residential-care-recruitment.html'],
+                ['registered-manager-recruitment', 'registered-manager-recruitment.html'],
                 ['social-care-recruitment', 'social-care-recruitment.html'],
                 ['hospitality-recruitment', 'hospitality-recruitment.html'],
                 ['engineering-recruitment', 'engineering-recruitment.html'],
@@ -185,8 +201,9 @@ class ClaytonMilesHeader extends HTMLElement {
                 ? firstBanner.getBoundingClientRect().bottom + currentScrollY
                 : window.innerHeight;
             const movement = currentScrollY - lastScrollY;
+            const revealAfter = document.body.classList.contains('rm-page') && window.innerWidth <= 900 ? 80 : bannerBottom;
 
-            if (currentScrollY <= bannerBottom) {
+            if (currentScrollY <= revealAfter) {
                 setEmployerBanner(false);
             } else if (movement > 4 && !mobileNav.classList.contains('open')) {
                 setEmployerBanner(true);
@@ -248,6 +265,8 @@ class ClaytonMilesHeader extends HTMLElement {
         header.addEventListener('mouseleave', scheduleDesktopClose);
 
         const closeMobileMenu = () => {
+            header.classList.remove('is-mobile-menu-open');
+            document.documentElement.classList.remove('mobile-menu-open');
             burger.classList.remove('open');
             mobileNav.classList.remove('open');
             burger.setAttribute('aria-expanded', 'false');
@@ -258,11 +277,22 @@ class ClaytonMilesHeader extends HTMLElement {
 
         burger.addEventListener('click', () => {
             const open = !mobileNav.classList.contains('open');
+            if (!open) {
+                closeMobileMenu();
+                return;
+            }
             if (open) setEmployerBanner(false);
+            const menuTop = this.querySelector('.header-inner').getBoundingClientRect().bottom + 18;
+            header.style.setProperty('--mobile-menu-top', `${menuTop}px`);
+            header.classList.add('is-mobile-menu-open');
+            document.documentElement.classList.add('mobile-menu-open');
             mobileNav.classList.toggle('open', open);
             burger.classList.toggle('open', open);
             burger.setAttribute('aria-expanded', String(open));
             burger.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 900) closeMobileMenu();
         });
 
         this.querySelectorAll('.mobile-nav > .mobile-nav-actions > .header-menu-item').forEach(item => {
@@ -277,6 +307,7 @@ class ClaytonMilesHeader extends HTMLElement {
 
         this.querySelectorAll('.mega-menu-hire').forEach(menu => {
             const sectorsControl = menu.querySelector('.menu-level-current');
+            if (!sectorsControl) return;
             const showSectors = () => {
                 menu.classList.add('is-sector-open');
                 sectorsControl.setAttribute('aria-expanded', 'true');
@@ -296,9 +327,24 @@ class ClaytonMilesHeader extends HTMLElement {
             if (!this.contains(event.target)) closeDesktopMenus();
         });
         document.addEventListener('keydown', event => {
+            if (event.key === 'Tab' && mobileNav.classList.contains('open')) {
+                const controls = [...header.querySelectorAll('a[href], button:not([disabled])')]
+                    .filter(control => control.getClientRects().length && getComputedStyle(control).visibility !== 'hidden');
+                const first = controls[0];
+                const last = controls[controls.length - 1];
+                if (event.shiftKey && document.activeElement === first) {
+                    event.preventDefault();
+                    last?.focus();
+                } else if (!event.shiftKey && document.activeElement === last) {
+                    event.preventDefault();
+                    first?.focus();
+                }
+            }
             if (event.key === 'Escape') {
+                const wasOpen = mobileNav.classList.contains('open');
                 closeDesktopMenus();
                 closeMobileMenu();
+                if (wasOpen) burger.focus();
             }
         });
     }
