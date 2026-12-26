@@ -9,3 +9,4 @@ exclude:
   - docs
   - tools
   - node_modules
+  - seo-audit-1.pdf
