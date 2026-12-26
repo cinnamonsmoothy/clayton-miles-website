@@ -1,0 +1,11 @@
+# Source folders must never become public page URL prefixes.
+# Each HTML page in pages/ pins its existing root URL with a permalink.
+url: https://claytonmiles.co.uk
+baseurl: ""
+theme: null
+exclude:
+  - README.md
+  - THIRD_PARTY_NOTICES.md
+  - docs
+  - tools
+  - node_modules

@@ -90,6 +90,8 @@ York|53.96|-1.08`.split('\n').map(row => {
     const project = (lon, lat) => [300 + ((lon + 8.6) * 49 - 255) * 31 / 49, 615 - (lat - 49.7) * 53];
     let matches = [], active = -1, currentView = [0, 0, 600, 650], animation;
     let mapLoaded = false, selectedCity;
+    // Animate a shared path per phase instead of hundreds of individual rings.
+    const pulseGroups = new WeakMap();
     const majorCities = new Set(['London', 'Birmingham', 'Manchester', 'Newcastle upon Tyne', 'Norwich', 'Bristol', 'Plymouth', 'Cardiff', 'Belfast', 'Edinburgh', 'Glasgow', 'Aberdeen', 'Inverness', 'Leeds']);
     const drawLabels = city => {
         const labels = document.getElementById('rm-map-labels');
@@ -124,17 +126,28 @@ York|53.96|-1.08`.split('\n').map(row => {
         animation = requestAnimationFrame(frame);
     };
     const addDot = (group, x, y, index, local = false) => {
-        const ring = document.createElementNS(ns, 'circle');
-        ring.setAttribute('cx', x); ring.setAttribute('cy', y);
-        ring.setAttribute('r', local ? '.65' : '1.5');
-        ring.setAttribute('class', 'rm-dot-ring');
-        ring.style.animationDelay = `${-(index % 12) * .15}s`;
-        group.append(ring);
+        let phases = pulseGroups.get(group);
+        if (!phases || !group.firstChild) {
+            phases = Array.from({ length: 12 }, (_, phase) => {
+                const ring = document.createElementNS(ns, 'path');
+                ring.setAttribute('class', 'rm-dot-ring');
+                ring.style.animationDelay = `${-phase * .15}s`;
+                group.append(ring);
+                return { ring, points: [] };
+            });
+            pulseGroups.set(group, phases);
+        }
+        const phase = phases[index % 12];
+        const radius = local ? .65 : 1.5;
+        phase.points.push(`M${x - radius},${y}a${radius},${radius} 0 1,0 ${radius * 2},0a${radius},${radius} 0 1,0 ${-radius * 2},0`);
         const circle = document.createElementNS(ns, 'circle');
         circle.setAttribute('cx', x); circle.setAttribute('cy', y);
         circle.setAttribute('r', local ? '.65' : '1.5');
         circle.setAttribute('class', 'rm-dot-core');
         group.append(circle);
+    };
+    const finishDots = group => {
+        pulseGroups.get(group)?.forEach(({ ring, points }) => ring.setAttribute('d', points.join('')));
     };
     const showCity = city => {
         selectedCity = city;
@@ -149,6 +162,7 @@ York|53.96|-1.08`.split('\n').map(row => {
                 const angle = i * 2.39996, radius = 10 + Math.sqrt(i) * 6;
                 addDot(localDots, x + Math.cos(angle) * radius, y + Math.sin(angle) * radius, i, true);
             }
+            finishDots(localDots);
             const focus = document.getElementById('rm-map-focus');
             focus.hidden = false; focus.removeAttribute('hidden'); focus.setAttribute('cx', x); focus.setAttribute('cy', y);
         }
@@ -206,6 +220,22 @@ York|53.96|-1.08`.split('\n').map(row => {
                 addDot(dots, x + Math.cos(angle) * radius, y + Math.sin(angle) * radius, index + j);
             }
         });
+        finishDots(dots);
+        // No continuous SVG painting while visitors are elsewhere on the page.
+        let mapVisible = false;
+        const updateMotion = () => svg.classList.toggle('rm-map-active', mapVisible && !document.hidden && !reduceMotion.matches);
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(entries => {
+                mapVisible = entries[0].isIntersecting;
+                updateMotion();
+            });
+            observer.observe(svg);
+        } else {
+            mapVisible = true;
+        }
+        document.addEventListener('visibilitychange', updateMotion);
+        reduceMotion.addEventListener('change', updateMotion);
+        updateMotion();
         world.setAttribute('aria-hidden', 'true'); mapLoaded = true;
         drawLabels();
         if (selectedCity) showCity(selectedCity);
