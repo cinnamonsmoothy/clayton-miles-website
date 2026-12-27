@@ -21,11 +21,15 @@ def page_routes():
         match = re.match(rb"\A---\r?\n(.*?)\r?\n---\r?\n", data, re.S)
         if not match:
             raise ValueError(f"Missing front matter: {source.name}")
-        permalink = re.search(rb"^permalink: (/[^\s]+\.html)\r?$", match[1], re.M)
+        permalink = re.search(rb"^permalink: (/[^\s?#]+\.html)\r?$", match[1], re.M)
         if not permalink:
-            raise ValueError(f"Missing root HTML permalink: {source.name}")
+            raise ValueError(f"Missing HTML permalink: {source.name}")
         route = permalink[1].decode("utf-8")
-        if route != f"/{source.name}" or route in routes:
+        # New location pages use /locations/city.html. Existing root URLs
+        # still have to match the source name, and traversal is never allowed.
+        expected_name = route.lstrip('/').replace('/', '-')
+        if (expected_name != source.name or '..' in route.split('/')
+                or route in routes or '\\' in route or '//' in route):
             raise ValueError(f"Changed or duplicate public URL: {source.name}")
         routes[route] = (source, match.end())
     return routes
@@ -37,7 +41,7 @@ class PreviewHandler(SimpleHTTPRequestHandler):
 
     def send_head(self):
         path = unquote(urlsplit(self.path).path)
-        if path.startswith(("/pages/", "/tools/", "/docs/", "/.")) or path == "/_config.yml":
+        if path.startswith(("/pages/", "/tools/", "/docs/", "/page-briefs-deletelater/", "/.")) or path == "/_config.yml":
             self.send_error(404)
             return None
         routes = page_routes()

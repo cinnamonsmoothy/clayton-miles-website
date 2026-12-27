@@ -39,20 +39,35 @@ class ClaytonMilesHeader extends HTMLElement {
             { name: 'Engineering', page: 'engineering-recruitment' },
             { name: 'Logistics & Transport', page: 'logistics-transport-recruitment' },
             {
-                name: 'Admin & HR',
-                page: 'admin-hr-recruitment.html'
+                name: 'Admin Recruitment',
+                page: 'admin-recruitment'
             },
             { name: 'Automotive', page: 'automotive-recruitment' },
             { name: 'Art & Galleries', page: 'art-gallery-recruitment' }
         ];
 
         const chevron = `<svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>`;
-        const managerLink = '<a href="registered-manager-recruitment">Registered Manager recruitment</a>';
-        const sectorItems = prefix => sectors.map(({ name, page }) => `
-            <li class="sector-menu-item${page === 'childrens-residential-care-recruitment' ? ' sector-has-children' : ''}">
-                <div class="sector-menu-row"><a class="sector-menu-toggle" href="${page}"><span>${name}</span></a>${page === 'childrens-residential-care-recruitment' ? `<button class="sector-child-toggle" type="button" aria-label="Show Children's Residential Care services" aria-expanded="false" aria-controls="${prefix}-manager-menu">${chevron}</button>` : ''}</div>
-                ${prefix === 'mobile' && page === 'childrens-residential-care-recruitment' ? `<ul class="sector-child-links" id="mobile-manager-menu" hidden><li>${managerLink}</li></ul>` : ''}
-            </li>`).join('');
+        const managerLink = '<a href="/registered-manager-recruitment">Registered Manager recruitment</a>';
+        const sectorChildren = {
+            'childrens-residential-care-recruitment': {
+                id: 'manager', name: 'Children’s Residential Care', links: [managerLink]
+            },
+            'admin-recruitment': {
+                id: 'admin', name: 'Admin Recruitment', links: [
+                    '<a href="/hr-recruitment">HR recruitment</a>',
+                    '<a href="/payroll-recruitment">Payroll recruitment</a>',
+                    '<a href="/document-controller-recruitment">Document Controller recruitment</a>'
+                ]
+            }
+        };
+        const sectorItems = prefix => sectors.map(({ name, page }) => {
+            const child = sectorChildren[page];
+            return `
+            <li class="sector-menu-item${child ? ' sector-has-children' : ''}"${child ? ` data-children-label="${child.name}"` : ''}>
+                <div class="sector-menu-row"><a class="sector-menu-toggle" href="/${page}"><span>${name}</span></a>${child ? `<button class="sector-child-toggle" type="button" aria-label="Show ${child.name} services" aria-expanded="false" aria-controls="${prefix}-${child.id}-menu">${chevron}</button>` : ''}</div>
+                ${prefix === 'mobile' && child ? `<ul class="sector-child-links" id="mobile-${child.id}-menu" hidden>${child.links.map(link => `<li>${link}</li>`).join('')}</ul>` : ''}
+            </li>`;
+        }).join('');
 
         const hireMenu = prefix => prefix === 'mobile' ? `
             <div class="mega-menu mega-menu-hire mobile-hire-panel" id="mobile-hire-menu">
@@ -62,41 +77,30 @@ class ClaytonMilesHeader extends HTMLElement {
                     <ul class="mobile-hire-sectors">${sectorItems(prefix)}</ul>
                     <p class="mobile-hire-subheading">Explore staffing options</p>
                     <div class="mobile-hire-options">
-                        <a href="staffing-solutions.html?type=permanent">Permanent staff</a>
-                        <a href="staffing-solutions.html?type=temporary">Temporary staff</a>
+                        <a href="/staffing-solutions.html?type=permanent">Permanent staff</a>
+                        <a href="/staffing-solutions.html?type=temporary">Temporary staff</a>
                     </div>
-                    <a class="mobile-hire-help" href="contact.html?type=hire">Not sure? Talk to our team</a>
+                    <a class="mobile-hire-help" href="/contact.html?type=hire">Not sure? Talk to our team</a>
                 </div>
             </div>` : `
-            <div class="mega-menu mega-menu-hire" id="${prefix}-hire-menu">
-                <div class="mega-menu-inner mega-menu-hierarchy">
-                    <div class="menu-level menu-level-primary">
-                        <p class="mega-menu-label">Hire staff</p>
-                        <button class="menu-level-current" type="button" aria-expanded="false" aria-controls="${prefix}-sector-list">Sectors <span aria-hidden="true">→</span></button>
-                        <a href="staffing-solutions.html?type=permanent"><span>Permanent staffing solutions</span></a>
-                        <a href="staffing-solutions.html?type=temporary"><span>Temporary staffing solutions</span></a>
-                    </div>
-                    <div class="menu-level menu-level-sectors" id="${prefix}-sector-list">
-                        <p class="mega-menu-label">Sectors</p>
-                        <ul class="sector-menu-grid">${sectorItems(prefix)}</ul>
-                    </div>
-                    <div class="menu-level menu-level-roles" id="desktop-manager-menu">
-                        <p class="mega-menu-label">Children’s Residential Care</p>
-                        <div class="role-menu is-active">${managerLink}</div>
-                    </div>
+            <div class="mega-menu mega-menu-hire compact-hire-menu" id="${prefix}-hire-menu">
+                <div class="mega-menu-inner compact-hire-inner">
+                        <button class="desktop-sector-toggle" type="button" aria-expanded="false" aria-controls="direct-sector-panel">Sectors ${chevron}</button>
+                        <a class="desktop-staffing-option" href="/staffing-solutions.html?type=permanent">Permanent staffing</a>
+                        <a class="desktop-staffing-option" href="/staffing-solutions.html?type=temporary">Temporary staffing</a>
+                        <ul class="compact-sector-list" id="direct-sector-panel">${sectors.map(({name,page}) => {
+                            const child = sectorChildren[page];
+                            return `<li><div class="compact-sector-row"><a href="/${page}">${name}</a>${child ? `<button type="button" data-direct-children aria-label="Show ${name} specialisms" aria-expanded="false" aria-controls="direct-${child.id}-children">${chevron}</button>` : ''}</div>${child ? `<ul class="compact-sector-children" id="direct-${child.id}-children" hidden>${child.links.map(link => `<li>${link}</li>`).join('')}</ul>` : ''}</li>`;
+                        }).join('')}</ul>
                 </div>
             </div>`;
 
         const findMenu = prefix => `
             <div class="mega-menu mega-menu-find" id="${prefix}-find-menu">
                 <div class="mega-menu-inner">
-                    <div class="mega-menu-intro">
-                        <h2>Your next move starts here.</h2>
-                        <p>Browse current roles or send your CV directly to our recruitment team.</p>
-                    </div>
                     <div class="candidate-menu-links">
-                        <a href="vacancies.html"><span><strong>View current vacancies</strong><small>Explore every live opportunity</small></span></a>
-                        <a href="mailto:zara@claytonmiles.cc?subject=CV%20Submission"><span><strong>Send your CV</strong><small>Introduce yourself to our team</small></span></a>
+                        <a href="/vacancies.html">View vacancies</a>
+                        <a href="mailto:zara@claytonmiles.cc?subject=CV%20Submission">Send your CV</a>
                     </div>
                 </div>
             </div>`;
@@ -112,19 +116,19 @@ class ClaytonMilesHeader extends HTMLElement {
             </div>`;
 
         const whatsapp = `<a class="header-action header-action-whatsapp" href="https://wa.me/447355701322?text=Hi%20Clayton%20Miles%2C%20I%27d%20like%20to%20speak%20with%20your%20team." target="_blank" rel="noopener noreferrer">WhatsApp Us</a>`;
-        const contact = `<a class="header-text-link" href="contact.html">Contact</a>`;
+        const contact = `<a class="header-text-link" href="/contact.html">Contact</a>`;
 
         this.innerHTML = `${iconSprite}
             <header class="site-header">
                 <div class="header-inner">
                     <a class="logo" href="/" aria-label="Clayton Miles Recruitment home">
-                        <img src="images/logo.png" alt="Clayton Miles Recruitment">
+                        <img src="/images/logo.png" alt="Clayton Miles Recruitment">
                     </a>
                     <nav class="header-actions" aria-label="Primary navigation">
                         ${menuControls('desktop')}
                         ${contact}
-                        ${whatsapp}
                     </nav>
+                    <div class="desktop-header-whatsapp">${whatsapp}</div>
                     <button class="burger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation">
                         <span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span>
                     </button>
@@ -149,8 +153,9 @@ class ClaytonMilesHeader extends HTMLElement {
         };
 
         const resolveLocalPageLinks = () => {
-            const localHosts = new Set(['localhost', '127.0.0.1', '[::1]']);
-            const usesStaticFileRoutes = window.location.protocol === 'file:' || localHosts.has(window.location.hostname);
+            // The preview server resolves clean routes, including nested cities.
+            // Rewriting '/' to a relative index.html would break their home link.
+            const usesStaticFileRoutes = window.location.protocol === 'file:';
             if (!usesStaticFileRoutes) return;
 
             const localRoutes = new Map([
@@ -240,6 +245,11 @@ class ClaytonMilesHeader extends HTMLElement {
             menu.classList.remove('has-active-role');
             menu.querySelectorAll('.sector-child-toggle').forEach(button => button.setAttribute('aria-expanded', 'false'));
             menu.querySelectorAll('.sector-child-links').forEach(list => { list.hidden = true; });
+            menu.querySelectorAll('[data-direct-children]').forEach(button => button.setAttribute('aria-expanded', 'false'));
+            menu.querySelectorAll('.compact-sector-children').forEach(list => { list.hidden = true; });
+            menu.querySelector('.desktop-sector-toggle')?.setAttribute('aria-expanded', 'false');
+            menu.querySelectorAll('.role-menu').forEach(list => list.classList.remove('is-active'));
+            menu.querySelectorAll('.sector-menu-item').forEach(item => item.classList.remove('is-active'));
             menu.querySelector('.menu-level-current')?.setAttribute('aria-expanded', 'false');
         };
 
@@ -253,7 +263,7 @@ class ClaytonMilesHeader extends HTMLElement {
         };
         const scheduleDesktopClose = () => {
             window.clearTimeout(closeTimer);
-            closeTimer = window.setTimeout(closeDesktopMenus, 180);
+            closeTimer = window.setTimeout(closeDesktopMenus, 300);
         };
 
         desktopItems.forEach(item => {
@@ -312,14 +322,66 @@ class ClaytonMilesHeader extends HTMLElement {
             });
         });
 
+        this.querySelectorAll('[data-direct-children]').forEach(button => {
+            const show = () => {
+                const menu = button.closest('.mega-menu-hire');
+                menu.querySelectorAll('[data-direct-children]').forEach(other => other.setAttribute('aria-expanded', String(other === button)));
+                menu.querySelectorAll('.compact-sector-children').forEach(list => { list.hidden = list.id !== button.getAttribute('aria-controls'); });
+            };
+            button.closest('.compact-sector-row').addEventListener('mouseenter', show);
+            button.addEventListener('focus', show);
+            button.addEventListener('click', () => {
+                const open = button.getAttribute('aria-expanded') !== 'true';
+                const menu = button.closest('.mega-menu-hire');
+                menu.querySelectorAll('[data-direct-children]').forEach(other => other.setAttribute('aria-expanded', String(other === button && open)));
+                menu.querySelectorAll('.compact-sector-children').forEach(list => { list.hidden = !(open && list.id === button.getAttribute('aria-controls')); });
+            });
+        });
+
+        const desktopHire = this.querySelector('#desktop-hire-menu');
+        const sectorToggle = desktopHire.querySelector('.desktop-sector-toggle');
+        const showDesktopSectors = () => {
+            desktopHire.classList.add('is-sector-open');
+            sectorToggle.setAttribute('aria-expanded', 'true');
+        };
+        sectorToggle.addEventListener('mouseenter', showDesktopSectors);
+        sectorToggle.addEventListener('focus', showDesktopSectors);
+        sectorToggle.addEventListener('click', showDesktopSectors);
+        desktopHire.querySelectorAll('.desktop-staffing-option').forEach(link => {
+            link.addEventListener('focus', () => resetHireMenu(desktopHire));
+        });
+        desktopHire.querySelectorAll('.compact-sector-list > li').forEach(item => {
+            if (item.querySelector('[data-direct-children]')) return;
+            const closeChildren = () => {
+                desktopHire.querySelectorAll('[data-direct-children]').forEach(button => button.setAttribute('aria-expanded', 'false'));
+                desktopHire.querySelectorAll('.compact-sector-children').forEach(list => { list.hidden = true; });
+            };
+            item.addEventListener('mouseenter', closeChildren);
+            item.addEventListener('focusin', closeChildren);
+        });
+
         this.querySelectorAll('.sector-has-children').forEach(item => {
             const button = item.querySelector('.sector-child-toggle');
             const menu = item.closest('.mega-menu-hire');
             const list = item.querySelector('.sector-child-links');
             const setChildren = open => {
-                button.setAttribute('aria-expanded', String(open));
-                if (list) list.hidden = !open;
-                else menu.classList.toggle('has-active-role', open);
+                if (list) {
+                    button.setAttribute('aria-expanded', String(open));
+                    list.hidden = !open;
+                    return;
+                }
+                if (!open && button.getAttribute('aria-expanded') !== 'true') return;
+                menu.querySelectorAll('.sector-child-toggle').forEach(toggle => {
+                    toggle.setAttribute('aria-expanded', String(open && toggle === button));
+                });
+                menu.querySelectorAll('.sector-menu-item').forEach(sector => {
+                    sector.classList.toggle('is-active', open && sector === item);
+                });
+                menu.querySelectorAll('.role-menu').forEach(panel => {
+                    panel.classList.toggle('is-active', open && panel.id === button.getAttribute('aria-controls'));
+                });
+                menu.querySelector('[data-child-menu-heading]').textContent = open ? item.dataset.childrenLabel : '';
+                menu.classList.toggle('has-active-role', open);
             };
             if (!list) {
                 item.addEventListener('mouseenter', () => setChildren(true));

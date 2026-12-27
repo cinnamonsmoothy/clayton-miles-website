@@ -108,10 +108,13 @@ document.addEventListener('DOMContentLoaded', () => {
             const breadcrumb = hero.querySelector('.hgv-breadcrumb');
             if (breadcrumb) {
                 window.requestAnimationFrame(() => {
-                    const headerBottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom || 0;
-                    const headingTop = fittedHeading.getBoundingClientRect().top;
-                    const breadcrumbTop = (headerBottom + headingTop - breadcrumb.getBoundingClientRect().height) / 2;
-                    hero.style.setProperty('--hero-breadcrumb-top', `${breadcrumbTop - hero.getBoundingClientRect().top}px`);
+                    // Position within the hero, not the scrolled viewport. The
+                    // fixed header stays on screen while the hero moves away;
+                    // mixing those coordinates makes a resize move the crumb
+                    // down into the heading when returning to the top.
+                    const headingTop = fittedHeading.getBoundingClientRect().top - hero.getBoundingClientRect().top;
+                    const breadcrumbTop = (headerHeight + headingTop - breadcrumb.getBoundingClientRect().height) / 2;
+                    hero.style.setProperty('--hero-breadcrumb-top', `${breadcrumbTop}px`);
                 });
             }
         };

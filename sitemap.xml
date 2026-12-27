@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://claytonmiles.co.uk/</loc>
+        <lastmod>2026-12-27</lastmod>
     </url>
     <url>
         <loc>https://claytonmiles.co.uk/vacancies.html</loc>
@@ -25,7 +26,8 @@
         <loc>https://claytonmiles.co.uk/engineering-recruitment</loc>
     </url>
     <url>
-        <loc>https://claytonmiles.co.uk/admin-hr-recruitment.html</loc>
+        <loc>https://claytonmiles.co.uk/admin-recruitment</loc>
+        <lastmod>2026-12-27</lastmod>
     </url>
     <url>
         <loc>https://claytonmiles.co.uk/logistics-transport-recruitment</loc>
@@ -38,5 +40,38 @@
     </url>
     <url>
         <loc>https://claytonmiles.co.uk/registered-manager-recruitment</loc>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/hr-recruitment</loc>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/payroll-recruitment</loc>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/document-controller-recruitment</loc>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations/london</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations/manchester</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations/birmingham</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations/leeds</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://claytonmiles.co.uk/locations/edinburgh</loc>
+        <lastmod>2026-12-27</lastmod>
     </url>
 </urlset>

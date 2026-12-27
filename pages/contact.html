@@ -32,6 +32,8 @@ permalink: /contact.html
     <meta name="twitter:description" content="Contact Clayton Miles Recruitment by WhatsApp, email or phone. We aim to reply within two hours.">
     <meta name="twitter:image" content="https://claytonmiles.co.uk/images/social-share.png">
     <meta name="twitter:image:alt" content="Clayton Miles Recruitment - UK recruitment specialists">
+    <link rel="stylesheet" href="/styles/recruitment-services.css">
+    <script src="/scripts/contact-brief.js" defer></script>
 </head>
 <body class="home-page contact-page">
     <site-header></site-header>
@@ -56,6 +58,24 @@ permalink: /contact.html
                         <span><small>Call us</small><strong>07355 701322</strong></span><span aria-hidden="true">→</span>
                     </a>
                 </div>
+            </div>
+        </section>
+
+        <section class="vacancy-brief-section" aria-labelledby="vacancy-brief-title">
+            <div class="home-container vacancy-brief-layout">
+                <div><span class="section-pill">For employers</span><h2 id="vacancy-brief-title">Tell us about your vacancy.</h2><p>Share the essentials of your permanent hire so we can discuss the right search. For temporary requirements, use the contact options above.</p><p>These buttons open your email or WhatsApp app with your brief ready to review. Nothing is sent automatically.</p><p>Looking for work? <a href="/vacancies.html">View current vacancies</a>.</p></div>
+                <form id="vacancy-brief" class="vacancy-brief-form" action="mailto:zara@claytonmiles.cc" method="post" enctype="text/plain">
+                    <div class="vacancy-brief-fields">
+                        <label>Job title<input name="jobTitle" required maxlength="120" autocomplete="off"></label>
+                        <label>Location / work base<input name="location" required maxlength="160" autocomplete="off"></label>
+                        <label>Specialism<input name="specialism" maxlength="120" autocomplete="off"></label>
+                        <label>Salary range<input name="salary" maxlength="120" autocomplete="off"></label>
+                        <label class="vacancy-brief-wide">Hiring timeframe<input name="timeframe" maxlength="160" autocomplete="off"></label>
+                        <label class="vacancy-brief-wide">Responsibilities, systems and working arrangements<textarea name="details" rows="5" maxlength="1500"></textarea></label>
+                    </div>
+                    <div class="contact-actions"><button class="button button-dark" type="submit" data-channel="email">Prepare email brief</button><button class="button button-outline" type="submit" data-channel="whatsapp">Prepare WhatsApp brief</button></div>
+                    <noscript><p>JavaScript is off. You can email your vacancy to <a href="mailto:zara@claytonmiles.cc">zara@claytonmiles.cc</a> or call <a href="tel:+447355701322">07355 701322</a>.</p></noscript>
+                </form>
             </div>
         </section>
     </main>
