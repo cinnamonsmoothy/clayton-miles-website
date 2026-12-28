@@ -1,0 +1,838 @@
+{
+  "maintenance-engineering-recruitment": {
+    "key": "maintenance-engineering",
+    "name": "Maintenance Engineering",
+    "animation": "engineering",
+    "hero_line": "Maintenance Engineering",
+    "people": "Maintenance Engineers",
+    "title": "Maintenance Engineering Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Maintenance Engineering Recruitment Agency",
+    "role_keys": [
+      [
+        "multi-skilled",
+        "cog"
+      ],
+      [
+        "electrical",
+        "users"
+      ],
+      [
+        "mechanical",
+        "cog"
+      ],
+      [
+        "reliability",
+        "users"
+      ],
+      [
+        "manager",
+        "cog"
+      ],
+      [
+        "technician",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "mechanical-engineering-recruitment",
+        "Mechanical Engineering Recruitment",
+        "search-check"
+      ],
+      [
+        "electrical-engineering-recruitment",
+        "Electrical Engineering Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Maintenance Engineers",
+      "Multi-skilled Engineers",
+      "Reliability Engineers",
+      "Maintenance Managers"
+    ]
+  },
+  "fire-security-recruitment": {
+    "key": "fire-security",
+    "name": "Fire &amp; Security",
+    "animation": "engineering",
+    "hero_line": "Fire &amp; Security",
+    "people": "Fire & Security Engineers",
+    "title": "Fire And Security Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Fire And Security Recruitment Agency",
+    "role_keys": [
+      [
+        "fire-alarm",
+        "cog"
+      ],
+      [
+        "security",
+        "users"
+      ],
+      [
+        "cctv",
+        "cog"
+      ],
+      [
+        "access",
+        "users"
+      ],
+      [
+        "service",
+        "cog"
+      ],
+      [
+        "commissioning",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "fire-safety-recruitment",
+        "Fire Safety Recruitment",
+        "search-check"
+      ],
+      [
+        "electrical-engineering-recruitment",
+        "Electrical Engineering Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Fire & Security Engineers",
+      "Fire Alarm Engineers",
+      "Security Engineers",
+      "CCTV Engineers"
+    ]
+  },
+  "hvac-recruitment": {
+    "key": "hvac",
+    "name": "HVAC",
+    "animation": "engineering",
+    "hero_line": "Specialist HVAC",
+    "people": "HVAC Engineers",
+    "title": "HVAC Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist HVAC Recruitment Agency",
+    "role_keys": [
+      [
+        "air-conditioning",
+        "cog"
+      ],
+      [
+        "refrigeration",
+        "users"
+      ],
+      [
+        "heating",
+        "cog"
+      ],
+      [
+        "ventilation",
+        "users"
+      ],
+      [
+        "service",
+        "cog"
+      ],
+      [
+        "technician",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "building-services-recruitment",
+        "Building Services Recruitment",
+        "search-check"
+      ],
+      [
+        "facilities-management-recruitment",
+        "Facilities Management Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "HVAC Engineers",
+      "Air Conditioning Engineers",
+      "Refrigeration Engineers",
+      "HVAC Service Engineers"
+    ]
+  },
+  "precision-engineering-recruitment": {
+    "key": "precision-engineering",
+    "name": "Precision Engineering &amp; CNC",
+    "animation": "engineering",
+    "hero_line": "Precision Engineering &amp; CNC",
+    "people": "CNC Machinists",
+    "title": "Precision Engineering Recruitment Agency UK | Clayton Miles",
+    "h1": "Precision Engineering & CNC Recruitment Agency",
+    "role_keys": [
+      [
+        "machinist",
+        "cog"
+      ],
+      [
+        "programmer",
+        "users"
+      ],
+      [
+        "setter",
+        "cog"
+      ],
+      [
+        "operator",
+        "users"
+      ],
+      [
+        "miller",
+        "cog"
+      ],
+      [
+        "turner",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "manufacturing-engineering-recruitment",
+        "Manufacturing Engineering Recruitment",
+        "search-check"
+      ],
+      [
+        "mechanical-engineering-recruitment",
+        "Mechanical Engineering Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "CNC Machinists",
+      "CNC Programmers",
+      "CNC Setters",
+      "CNC Turners"
+    ]
+  },
+  "building-services-recruitment": {
+    "key": "building-services",
+    "name": "Building Services",
+    "animation": "engineering",
+    "hero_line": "Building Services",
+    "people": "Building Services Engineers",
+    "title": "Building Services Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Building Services Recruitment Agency",
+    "role_keys": [
+      [
+        "mechanical",
+        "cog"
+      ],
+      [
+        "design",
+        "users"
+      ],
+      [
+        "projects",
+        "cog"
+      ],
+      [
+        "commissioning",
+        "users"
+      ],
+      [
+        "maintenance",
+        "cog"
+      ],
+      [
+        "bms",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "hvac-recruitment",
+        "HVAC Recruitment",
+        "search-check"
+      ],
+      [
+        "electrical-engineering-recruitment",
+        "Electrical Engineering Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Building Services Engineers",
+      "M&E Engineers",
+      "MEP Project Engineers",
+      "BMS Engineers"
+    ]
+  },
+  "facilities-management-recruitment": {
+    "key": "facilities-management",
+    "name": "Facilities Management",
+    "animation": "engineering",
+    "hero_line": "Facilities Management",
+    "people": "Facilities Managers",
+    "title": "Facilities Management Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Facilities Management Recruitment Agency",
+    "role_keys": [
+      [
+        "manager",
+        "cog"
+      ],
+      [
+        "coordinator",
+        "users"
+      ],
+      [
+        "engineer",
+        "cog"
+      ],
+      [
+        "hard-fm",
+        "users"
+      ],
+      [
+        "maintenance",
+        "cog"
+      ],
+      [
+        "leadership",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "building-services-recruitment",
+        "Building Services Recruitment",
+        "search-check"
+      ],
+      [
+        "hvac-recruitment",
+        "HVAC Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Facilities Managers",
+      "Facilities Coordinators",
+      "Facilities Engineers",
+      "FM Contract Managers"
+    ]
+  },
+  "fire-safety-recruitment": {
+    "key": "fire-safety",
+    "name": "Fire Safety",
+    "animation": "engineering",
+    "hero_line": "Specialist Fire Safety",
+    "people": "Fire Risk Assessors",
+    "title": "Fire Safety Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Fire Safety Recruitment Agency",
+    "role_keys": [
+      [
+        "assessor",
+        "cog"
+      ],
+      [
+        "engineer",
+        "users"
+      ],
+      [
+        "consultant",
+        "cog"
+      ],
+      [
+        "officer",
+        "users"
+      ],
+      [
+        "manager",
+        "cog"
+      ],
+      [
+        "passive",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "fire-security-recruitment",
+        "Fire &amp; Security Recruitment",
+        "search-check"
+      ],
+      [
+        "health-safety-recruitment",
+        "Health &amp; Safety Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Fire Risk Assessors",
+      "Fire Safety Consultants",
+      "Fire Engineers",
+      "Fire Safety Managers"
+    ]
+  },
+  "health-safety-recruitment": {
+    "key": "health-safety",
+    "name": "Health &amp; Safety",
+    "animation": "engineering",
+    "hero_line": "Health &amp; Safety",
+    "people": "Health & Safety Advisors",
+    "title": "Health And Safety Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Health And Safety Recruitment Agency",
+    "role_keys": [
+      [
+        "advisor",
+        "cog"
+      ],
+      [
+        "manager",
+        "users"
+      ],
+      [
+        "consultant",
+        "cog"
+      ],
+      [
+        "sheq",
+        "users"
+      ],
+      [
+        "ehs",
+        "cog"
+      ],
+      [
+        "construction",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "fire-safety-recruitment",
+        "Fire Safety Recruitment",
+        "search-check"
+      ],
+      [
+        "facilities-management-recruitment",
+        "Facilities Management Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Health & Safety Advisors",
+      "HSE Managers",
+      "SHEQ Managers",
+      "EHS Professionals"
+    ]
+  },
+  "mechanical-engineering-recruitment": {
+    "key": "mechanical-engineering",
+    "name": "Mechanical Engineering",
+    "animation": "engineering",
+    "hero_line": "Mechanical Engineering",
+    "people": "Mechanical Engineers",
+    "title": "Mechanical Engineering Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Mechanical Engineering Recruitment Agency",
+    "role_keys": [
+      [
+        "design",
+        "cog"
+      ],
+      [
+        "fitter",
+        "users"
+      ],
+      [
+        "technician",
+        "cog"
+      ],
+      [
+        "project",
+        "users"
+      ],
+      [
+        "service",
+        "cog"
+      ],
+      [
+        "leadership",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "maintenance-engineering-recruitment",
+        "Maintenance Engineering Recruitment",
+        "search-check"
+      ],
+      [
+        "precision-engineering-recruitment",
+        "Precision Engineering &amp; CNC Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Mechanical Engineers",
+      "Mechanical Design Engineers",
+      "Mechanical Fitters",
+      "Mechanical Project Engineers"
+    ]
+  },
+  "electrical-engineering-recruitment": {
+    "key": "electrical-engineering",
+    "name": "Electrical Engineering",
+    "animation": "engineering",
+    "hero_line": "Electrical Engineering",
+    "people": "Electrical Engineers",
+    "title": "Electrical Engineering Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Electrical Engineering Recruitment Agency",
+    "role_keys": [
+      [
+        "design",
+        "cog"
+      ],
+      [
+        "technician",
+        "users"
+      ],
+      [
+        "project",
+        "cog"
+      ],
+      [
+        "commissioning",
+        "users"
+      ],
+      [
+        "controls",
+        "cog"
+      ],
+      [
+        "leadership",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "mechanical-engineering-recruitment",
+        "Mechanical Engineering Recruitment",
+        "search-check"
+      ],
+      [
+        "building-services-recruitment",
+        "Building Services Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Electrical Engineers",
+      "Electrical Design Engineers",
+      "Electrical Technicians",
+      "Electrical Commissioning Engineers"
+    ]
+  },
+  "manufacturing-engineering-recruitment": {
+    "key": "manufacturing-engineering",
+    "name": "Manufacturing Engineering",
+    "animation": "engineering",
+    "hero_line": "Manufacturing",
+    "people": "Manufacturing Engineers",
+    "title": "Manufacturing Recruitment Agency UK | Clayton Miles",
+    "h1": "Specialist Manufacturing Recruitment Agency",
+    "role_keys": [
+      [
+        "manufacturing",
+        "cog"
+      ],
+      [
+        "production",
+        "users"
+      ],
+      [
+        "process",
+        "cog"
+      ],
+      [
+        "quality",
+        "users"
+      ],
+      [
+        "management",
+        "cog"
+      ],
+      [
+        "improvement",
+        "users"
+      ]
+    ],
+    "related_links": [
+      [
+        "engineering-recruitment",
+        "Engineering Recruitment",
+        "cog"
+      ],
+      [
+        "precision-engineering-recruitment",
+        "Precision Engineering &amp; CNC Recruitment",
+        "search-check"
+      ],
+      [
+        "maintenance-engineering-recruitment",
+        "Maintenance Engineering Recruitment",
+        "search-check"
+      ]
+    ],
+    "industry_links": [
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ],
+      [
+        "warehouse",
+        "#roles"
+      ],
+      [
+        "briefcase-business",
+        "#roles"
+      ]
+    ],
+    "rotating_roles": [
+      "Manufacturing Engineers",
+      "Production Engineers",
+      "Process Engineers",
+      "Quality Engineers"
+    ]
+  }
+}

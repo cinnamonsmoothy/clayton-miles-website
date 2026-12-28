@@ -8991,3 +8991,127 @@ body {
     .home-page .mega-menu.compact-hire-menu { left: -75px; }
     .compact-sector-list { width: 270px; }
 }
+
+/* Shared recruitment benefits below each recruitment hero. */
+.admin-trust-strip {
+    padding-block: 18px;
+    border-bottom: 1px solid #e6e6e0;
+    background: #ffffff;
+}
+
+.admin-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-block: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.admin-trust-grid li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 28px 24px;
+}
+
+.admin-trust-grid li + li {
+    border-left: 1px solid #deded8;
+}
+
+.admin-trust-grid svg {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    fill: none;
+    stroke: #111;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.admin-trust-grid strong,
+.admin-trust-grid span {
+    display: block;
+}
+
+.admin-trust-grid strong {
+    color: #111;
+    font-size: clamp(1.15rem, 1.8vw, 1.6rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.2;
+}
+
+.admin-trust-grid span {
+    margin-top: 7px;
+    color: #5d5d58;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .admin-trust-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .admin-trust-grid li {
+        justify-content: flex-start;
+        padding: 22px 12px;
+    }
+
+    .admin-trust-grid li + li {
+        border-left: 0;
+        border-top: 1px solid #deded8;
+    }
+}
+
+/* Homepage hero fills the viewport; content can grow on shorter screens. */
+.homepage-landing > site-header {
+    display: block;
+    height: 0;
+}
+
+.homepage-landing .home-hero,
+.homepage-landing .hero-grid {
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+.homepage-landing .hero-grid {
+    padding-block: 140px 60px;
+}
+
+@media (max-width: 900px) {
+    .homepage-landing .hero-grid {
+        padding-block: 120px 40px;
+        gap: 24px;
+        align-content: center;
+    }
+
+    .homepage-landing .hero-art {
+        width: min(100%, 640px);
+        margin-inline: auto;
+    }
+
+    .homepage-landing .hero-art-frame {
+        aspect-ratio: auto;
+    }
+
+    .homepage-landing .hero-art-frame :is(img, video) {
+        max-height: 32svh;
+        object-fit: contain;
+    }
+}
+
+/* Compact native controls keep mobile location selection beside its map. */
+.mobile-map-picker { display: none; }
+@media (max-width: 900px) {
+    .mobile-map-picker { display: grid; gap: 10px; width: 100%; min-width: 0; margin-bottom: 18px; color: #111; }
+    .mobile-map-picker label { font-size: .85rem; font-weight: 600; }
+    .mobile-map-picker select { box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px; padding: 12px; border: 1px solid #aaa; border-radius: 6px; background: #fff; color: #111; font: inherit; font-size: 16px; }
+    .mobile-map-picker select:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .mobile-map-picker-detail { margin: 0; font-size: .8rem; line-height: 1.5; }
+    .mobile-map-picker-link { font-size: .85rem; text-decoration: underline; }
+    .mobile-map-picker [hidden] { display: none; }
+}

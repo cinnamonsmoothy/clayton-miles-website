@@ -2119,3 +2119,10 @@ html.mobile-menu-open .rm-page .rm-mobile-cta { visibility:hidden; pointer-event
  .rm-page .rm-comparison thead tr>:nth-child(2) { border-top-left-radius:18px; }
  .rm-page .rm-comparison tbody tr:last-child>:nth-child(2) { border-bottom-left-radius:18px; }
 }
+
+@media (max-width: 900px) {
+    .rm-area-map .mobile-map-picker { box-sizing: border-box; padding: 20px 20px 0; color: #fff; }
+    .rm-area-map:has(.mobile-map-picker) svg { height: clamp(180px, 34svh, 320px); }
+    .rm-area-map:has(.mobile-map-picker) .rm-area-map-top,
+    .rm-area-map:has(.mobile-map-picker) .rm-area-map-bottom { position: static; margin: 16px 20px; }
+}

@@ -89,7 +89,7 @@ York|53.96|-1.08`.split('\n').map(row => {
     const ns = 'http://www.w3.org/2000/svg';
     const project = (lon, lat) => [300 + ((lon + 8.6) * 49 - 255) * 31 / 49, 615 - (lat - 49.7) * 53];
     let matches = [], active = -1, currentView = [0, 0, 600, 650], animation;
-    let mapLoaded = false, selectedCity;
+    let mapLoaded = false, selectedCity, picker;
     // Animate a shared path per phase instead of hundreds of individual rings.
     const pulseGroups = new WeakMap();
     const majorCities = new Set(['London', 'Birmingham', 'Manchester', 'Newcastle upon Tyne', 'Norwich', 'Bristol', 'Plymouth', 'Cardiff', 'Belfast', 'Edinburgh', 'Glasgow', 'Aberdeen', 'Inverness', 'Leeds']);
@@ -149,7 +149,7 @@ York|53.96|-1.08`.split('\n').map(row => {
     const finishDots = group => {
         pulseGroups.get(group)?.forEach(({ ring, points }) => ring.setAttribute('d', points.join('')));
     };
-    const showCity = city => {
+    const showCity = (city, { focus = true } = {}) => {
         selectedCity = city;
         const [x, y] = project(city.lon, city.lat);
         if (mapLoaded) {
@@ -170,7 +170,8 @@ York|53.96|-1.08`.split('\n').map(row => {
         document.getElementById('rm-area-name').textContent = city.name;
         document.getElementById('rm-map-caption').textContent = city.name;
         document.getElementById('rm-map-reset').hidden = false;
-        document.getElementById('rm-area-whatsapp').focus({ preventScroll: true });
+        picker?.sync(city.name);
+        if (focus) document.getElementById('rm-area-whatsapp').focus({ preventScroll: true });
     };
     const render = () => {
         const term = input.value.trim().toLowerCase();
@@ -202,12 +203,29 @@ York|53.96|-1.08`.split('\n').map(row => {
         }
     });
     const resetMap = () => {
+        picker?.sync('');
         svg.classList.remove('rm-map-zoomed');
         drawLabels();
         zoom([0, 0, 600, 650]); document.getElementById('rm-map-local-dots').replaceChildren();
         document.getElementById('rm-map-focus').setAttribute('hidden', ''); document.getElementById('rm-map-caption').textContent = 'United Kingdom'; document.getElementById('rm-map-reset').hidden = true;
     };
     document.getElementById('rm-map-reset').addEventListener('click', resetMap);
+    if (window.createMobileMapPicker) {
+        picker = window.createMobileMapPicker({
+            panel: document.querySelector('.rm-area-map'),
+            label: 'Choose a UK city',
+            placeholder: 'View the whole UK',
+            items: cities.map(city => ({ value: city.name, label: city.name })),
+            onSelect: value => {
+                const city = cities.find(item => item.name === value);
+                if (city) showCity(city, { focus: false });
+                else {
+                    selectedCity = null; resetMap(); result.hidden = true;
+                    search.hidden = false; input.value = '';
+                }
+            }
+        });
+    }
     document.getElementById('rm-area-reset').addEventListener('click', () => {
         selectedCity = null; resetMap(); result.hidden = true; search.hidden = false; input.value = ''; input.focus();
     });
@@ -238,5 +256,5 @@ York|53.96|-1.08`.split('\n').map(row => {
         updateMotion();
         world.setAttribute('aria-hidden', 'true'); mapLoaded = true;
         drawLabels();
-        if (selectedCity) showCity(selectedCity);
+        if (selectedCity) showCity(selectedCity, { focus: false });
 });

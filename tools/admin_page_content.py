@@ -52,7 +52,7 @@ FAQS = [
 ]
 
 
-def build_admin_body():
+def build_admin_body(refreshed=False):
     body = '''<section class="home-section logistics-intro"><div class="home-container logistics-intro-grid">
         <div class="logistics-intro-copy">
             <h2>Your specialist partner for admin and business support recruitment.</h2>
@@ -155,4 +155,7 @@ def build_admin_body():
         <svg viewBox="0 0 600 650" role="img" aria-labelledby="admin-map-title admin-map-description"><title id="admin-map-title">Admin recruitment across the United Kingdom</title><desc id="admin-map-description">Illustrative service regions. The highlighted area follows the selected region.</desc><defs><path id="admin-map-outline" d="{outline}"/><clipPath id="admin-map-clip"><use href="#admin-map-outline"/></clipPath></defs><use href="#admin-map-outline" class="admin-map-land"/><g clip-path="url(#admin-map-clip)" class="admin-map-regions">{polygons}</g></svg>
         <div class="admin-map-caption"><strong id="admin-map-region-label" aria-live="polite">London &amp; South East</strong><span>Illustrative service regions</span></div></div>'''
     body += f'<section class="home-section admin-section admin-coverage-section" id="coverage"><div class="home-container admin-coverage-layout">{coverage_copy}{coverage_map}</div></section>'
+    if refreshed:
+        from admin_editorial import improve_admin_body
+        body = improve_admin_body(body)
     return body

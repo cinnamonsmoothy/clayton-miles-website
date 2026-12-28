@@ -1,0 +1,1251 @@
+{
+  "scope": "11 engineering specialist pages; main-content paragraphs; sentences of at least eight words",
+  "excluded_shared_copy": [
+    "Region-control instructions",
+    "UK locations navigation links",
+    "Trust strip and interface labels"
+  ],
+  "before": {
+    "within_page_repeated_sentences": {
+      "maintenance-engineering-recruitment": [
+        "Reliable maintenance teams reduce avoidable downtime and keep production equipment working safely and consistently.",
+        "A breakdown response role needs different experience from a reliability appointment focused on recurring failures.",
+        "We clarify planned and reactive maintenance, plant responsibilities and escalation support before searching.",
+        "When comparing maintenance engineer recruitment agencies, look for a maintenance recruitment agency that understands the machinery, shift pattern and balance of electrical and mechanical work.",
+        "Our maintenance engineer recruitment starts with those practical requirements.",
+        "We discuss examples of breakdown diagnosis, planned maintenance and recurring-fault improvements, including equipment candidates personally worked on.",
+        "Required trade qualifications and site requirements are agreed before shortlisting."
+      ],
+      "fire-security-recruitment": [
+        "Dependable fire and security engineers keep installations, service visits and system faults moving towards a practical resolution.",
+        "Installation, commissioning and service appointments need different system knowledge and working patterns.",
+        "We agree which activities the new hire will own and the support available for unfamiliar systems.",
+        "When comparing fire and security recruitment agencies, choose fire and security recruiters who understand system types, service areas and customer contact.",
+        "Our fire and security engineering recruitment considers technical experience and the way your team delivers work.",
+        "We discuss the systems candidates have personally installed, commissioned or maintained, how they diagnose faults and the records they complete.",
+        "Manufacturer experience and required credentials are assessed against your requirements."
+      ],
+      "hvac-recruitment": [
+        "The right HVAC professionals help your team deliver reliable heating, ventilation, cooling and refrigeration services.",
+        "A mobile service engineer visiting customer sites needs different experience from an installer, commissioning engineer or technician maintaining a fixed estate.",
+        "We define the equipment, environment and responsibilities first.",
+        "When comparing HVAC recruitment agencies, look for HVAC recruitment specialists who clarify equipment types and the work behind each title.",
+        "Our HVAC engineer recruitment considers service, installation, commissioning and maintenance experience separately.",
+        "We discuss equipment candidates have worked on, tasks they personally owned and their approach to faults, service records and customer handovers.",
+        "Our HVAC recruiters distinguish essential system experience from knowledge that can be developed after joining."
+      ],
+      "precision-engineering-recruitment": [
+        "Precision manufacturing depends on people who understand the relationship between material, machine, programme and finished component.",
+        "An operator following a proven programme needs different experience from a setter proving a new job or a programmer developing a process.",
+        "We separate those responsibilities and agree tolerances, volumes and inspection work.",
+        "Our precision engineering recruitment includes a focused CNC recruitment agency service for machining employers.",
+        "When comparing CNC recruitment agencies, look for a clear understanding of controls, machine configurations and the CNC recruitment responsibilities behind the title.",
+        "We discuss components candidates have produced, machines and controls used, programme changes they personally made and checks they completed.",
+        "Machining recruitment should distinguish setup and programming ability from routine operation."
+      ],
+      "building-services-recruitment": [
+        "Effective building services teams connect technical design, installation, commissioning and reliable building operation.",
+        "A design appointment in a consultancy differs from site delivery or operational maintenance.",
+        "We establish the project stage, building use, systems and decision-making responsibilities before approaching candidates.",
+        "When comparing building services recruitment agencies, look for building services engineer recruitment built around the project remit.",
+        "As an M&E recruitment agency, we clarify mechanical and electrical responsibilities rather than treating every title as interchangeable.",
+        "We explore the systems candidates designed, delivered, commissioned or maintained and how they coordinated with other disciplines.",
+        "Reporting lines, site attendance and client contact are assessed alongside technical experience."
+      ],
+      "facilities-management-recruitment": [
+        "Strong facilities teams keep buildings, assets, contractors and service priorities working together.",
+        "A manager responsible for several sites needs different experience from a coordinator managing requests or an engineer maintaining assets.",
+        "We clarify the portfolio, service model and division of responsibilities.",
+        "When comparing facilities management recruitment agencies, look for an FM recruitment agency that understands your buildings and service obligations.",
+        "Our FM recruitment separates operational coordination, technical delivery and management accountability.",
+        "Our facilities management recruiters discuss the portfolios candidates supported and examples of managing service issues.",
+        "Technical facilities management recruitment also considers building systems, maintenance knowledge and practical site requirements."
+      ],
+      "fire-safety-recruitment": [
+        "Fire safety appointments need a clear understanding of assessment, technical advice, reporting and the limits of each role.",
+        "A fire risk assessor visiting existing buildings has a different remit from a fire engineer working on design or a manager coordinating an estate programme.",
+        "We establish building types, work scope and required experience.",
+        "When comparing fire safety recruitment agencies, look for fire safety recruiters who distinguish assessment, engineering and advisory work.",
+        "Fire risk assessor recruitment is shaped around the assessments, reporting and professional responsibilities in your brief.",
+        "We discuss building environments candidates supported, reports or technical work they personally produced and their escalation responsibilities.",
+        "Employer requirements for competence and role-specific credentials are established before shortlisting."
+      ],
+      "health-safety-recruitment": [
+        "Effective health and safety teams combine practical site understanding with clear advice, reporting and follow-through.",
+        "An advisor supporting daily site activity needs different experience from a manager overseeing several locations or a consultant delivering a defined programme.",
+        "We clarify hazards, workforce, reporting lines and authority.",
+        "When comparing health and safety recruitment agencies, look for health and safety recruiters who understand the operating environment.",
+        "As an HSE recruitment agency, we build the brief around risks and responsibilities the person will manage.",
+        "We discuss examples of site advice, investigations, audits and improvements candidates personally delivered.",
+        "HSE recruitment considers stakeholder influence and operational judgement alongside qualifications; a certificate alone does not establish fit.",
+        "For EHS recruitment, we also clarify any environmental responsibilities included in the role."
+      ],
+      "mechanical-engineering-recruitment": [
+        "Mechanical engineering appointments work best when design knowledge, equipment experience and hands-on responsibility match the job.",
+        "A mechanical design engineer developing components has a different remit from a fitter assembling machinery or a project engineer coordinating installation.",
+        "We clarify the equipment, processes and expected technical ownership.",
+        "When comparing mechanical engineering recruitment agencies, look for mechanical engineer recruitment grounded in your equipment and responsibilities.",
+        "Our mechanical engineering recruiters distinguish design, fitting, service and project experience before shortlisting.",
+        "Our mechanical engineering recruitment specialists discuss designs, assemblies, installations or faults candidates personally handled.",
+        "We explore how they worked with production, suppliers and other disciplines, alongside travel and working arrangements."
+      ],
+      "electrical-engineering-recruitment": [
+        "Electrical engineering hires need the right combination of system knowledge, technical responsibility and practical working experience.",
+        "An electrical design role differs from commissioning equipment on site or supporting installed systems.",
+        "We establish the system type, project stage, interfaces and level of independent responsibility before searching.",
+        "When comparing electrical engineering recruitment agencies, look for electrical engineer recruitment reflecting the actual systems and environment.",
+        "Our electrical engineering recruiters distinguish design, installation support, commissioning and technical problem-solving.",
+        "Our electrical engineering recruitment specialists discuss systems candidates designed, tested or commissioned and decisions they personally owned.",
+        "We assess drawings, fault-finding, documentation and collaboration against your brief."
+      ],
+      "manufacturing-engineering-recruitment": [
+        "Strong manufacturing teams connect production methods, quality, process improvement and practical operational delivery.",
+        "A production engineer improving a work cell needs different experience from a quality engineer investigating defects or a manager owning output and people.",
+        "We define the process, product, scale and responsibilities behind the vacancy.",
+        "When comparing manufacturing recruitment agencies, look for manufacturing engineering recruitment based on your production environment.",
+        "Our manufacturing engineer recruitment explores the work candidates delivered, from process changes to production support.",
+        "Our manufacturing recruitment specialists ask about processes candidates improved, problems they investigated and changes they personally implemented.",
+        "Industrial engineering recruitment also considers working patterns, communication with operators and operational ownership."
+      ]
+    },
+    "cross_page_repeated_sentences": {
+      "Reliable maintenance teams reduce avoidable downtime and keep production equipment working safely and consistently.": [
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "Tell us about your vacancy for a focused search built around your requirements.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "No upfront fees for permanent recruitment; pay upon successful placement.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree salary, location, working arrangements and search priorities before approaching candidates.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "No upfront search fees for permanent appointments; payment is due upon a successful placement under your agreed terms.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "For a broader technical brief, explore our engineering recruitment service .": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "The roles below show the different responsibilities we can discuss.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Explore our wider service for mechanical, electrical, manufacturing and technical appointments.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Mechanical engineering appointments work best when design knowledge, equipment experience and hands-on responsibility match the job.": [
+        "electrical-engineering-recruitment",
+        "maintenance-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Electrical engineering hires need the right combination of system knowledge, technical responsibility and practical working experience.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "fire-security-recruitment",
+        "maintenance-engineering-recruitment"
+      ],
+      "We help define the specialist remit, approach relevant professionals and coordinate the search.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Your team reviews the shortlist, interviews candidates and makes the hiring decision.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Search timelines depend on the role, location, required experience and candidate availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree expectations at the start and confirm notice periods before an appointment is agreed.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree essential experience, location, salary and working arrangements.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We discuss the work they personally delivered, their motivation and availability before making an introduction.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "You choose the right person for your team and pay upon a successful placement.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree the work base, attendance and travel requirements; service coverage does not imply an office in every city.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree the brief and fees before starting and keep you informed as the search progresses.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We confirm the role-specific fee and terms before searching; you pay upon a successful placement in line with those terms.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We aim to introduce suitable candidates within 48 hours for many briefs.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Timing depends on specialist experience, location, salary and availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We agree a realistic search plan and confirm notice periods separately.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Tell us your work base, site requirements, attendance pattern and any travel or call-outs.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We tailor the search to these practical details and confirm candidate availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Discuss temporary, fixed-term or contract requirements with our team so we can confirm the appropriate service, terms and availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We aim to introduce suitable candidates within 48 hours, subject to the brief and candidate availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Interviews, notice periods and start dates are agreed separately.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Dependable fire and security engineers keep installations, service visits and system faults moving towards a practical resolution.": [
+        "fire-safety-recruitment",
+        "fire-security-recruitment"
+      ],
+      "Fire safety appointments need a clear understanding of assessment, technical advice, reporting and the limits of each role.": [
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment"
+      ],
+      "The right HVAC professionals help your team deliver reliable heating, ventilation, cooling and refrigeration services.": [
+        "building-services-recruitment",
+        "facilities-management-recruitment",
+        "hvac-recruitment"
+      ],
+      "Effective building services teams connect technical design, installation, commissioning and reliable building operation.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "hvac-recruitment"
+      ],
+      "Strong facilities teams keep buildings, assets, contractors and service priorities working together.": [
+        "facilities-management-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment"
+      ],
+      "Precision manufacturing depends on people who understand the relationship between material, machine, programme and finished component.": [
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Strong manufacturing teams connect production methods, quality, process improvement and practical operational delivery.": [
+        "manufacturing-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Effective health and safety teams combine practical site understanding with clear advice, reporting and follow-through.": [
+        "fire-safety-recruitment",
+        "health-safety-recruitment"
+      ]
+    },
+    "cross_page_repeated_paragraphs": {
+      "Reliable maintenance teams reduce avoidable downtime and keep production equipment working safely and consistently.": [
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "We agree salary, location, working arrangements and search priorities before approaching candidates. No upfront search fees for permanent appointments; payment is due upon a successful placement under your agreed terms. For a broader technical brief, explore our engineering recruitment service .": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Explore our wider service for mechanical, electrical, manufacturing and technical appointments.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Mechanical engineering appointments work best when design knowledge, equipment experience and hands-on responsibility match the job.": [
+        "electrical-engineering-recruitment",
+        "maintenance-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Electrical engineering hires need the right combination of system knowledge, technical responsibility and practical working experience.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "fire-security-recruitment",
+        "maintenance-engineering-recruitment"
+      ],
+      "We help define the specialist remit, approach relevant professionals and coordinate the search. Your team reviews the shortlist, interviews candidates and makes the hiring decision.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Search timelines depend on the role, location, required experience and candidate availability. We agree expectations at the start and confirm notice periods before an appointment is agreed.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We coordinate interviews, feedback and offer discussions. You choose the right person for your team and pay upon a successful placement.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Permanent recruitment has no upfront search fee. We confirm the role-specific fee and terms before searching; you pay upon a successful placement in line with those terms.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "We aim to introduce suitable candidates within 48 hours for many briefs. Timing depends on specialist experience, location, salary and availability. We agree a realistic search plan and confirm notice periods separately.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Yes. Tell us your work base, site requirements, attendance pattern and any travel or call-outs. We tailor the search to these practical details and confirm candidate availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "This page focuses on permanent appointments. Discuss temporary, fixed-term or contract requirements with our team so we can confirm the appropriate service, terms and availability.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment",
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Dependable fire and security engineers keep installations, service visits and system faults moving towards a practical resolution.": [
+        "fire-safety-recruitment",
+        "fire-security-recruitment"
+      ],
+      "Fire safety appointments need a clear understanding of assessment, technical advice, reporting and the limits of each role.": [
+        "fire-safety-recruitment",
+        "fire-security-recruitment",
+        "health-safety-recruitment"
+      ],
+      "The right HVAC professionals help your team deliver reliable heating, ventilation, cooling and refrigeration services.": [
+        "building-services-recruitment",
+        "facilities-management-recruitment",
+        "hvac-recruitment"
+      ],
+      "Effective building services teams connect technical design, installation, commissioning and reliable building operation.": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment",
+        "facilities-management-recruitment",
+        "hvac-recruitment"
+      ],
+      "Strong facilities teams keep buildings, assets, contractors and service priorities working together.": [
+        "facilities-management-recruitment",
+        "health-safety-recruitment",
+        "hvac-recruitment"
+      ],
+      "Precision manufacturing depends on people who understand the relationship between material, machine, programme and finished component.": [
+        "manufacturing-engineering-recruitment",
+        "mechanical-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Strong manufacturing teams connect production methods, quality, process improvement and practical operational delivery.": [
+        "manufacturing-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "Effective health and safety teams combine practical site understanding with clear advice, reporting and follow-through.": [
+        "fire-safety-recruitment",
+        "health-safety-recruitment"
+      ]
+    }
+  },
+  "after": {
+    "within_page_repeated_sentences": {},
+    "cross_page_repeated_sentences": {},
+    "cross_page_repeated_paragraphs": {}
+  },
+  "pages": {
+    "maintenance-engineering-recruitment": {
+      "primary_keyword": "Maintenance engineering recruitment agency",
+      "keywords_present": 13,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 151,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Hire for the faults your production team actually faces.",
+        "From maintenance technicians to the person leading the department",
+        "Keep your engineers on the plant. Let us handle the search.",
+        "Industrial maintenance recruitment for equipment-intensive employers",
+        "How we find the maintenance support your site needs.",
+        "A realistic commute matters on a maintenance rota."
+      ]
+    },
+    "fire-security-recruitment": {
+      "primary_keyword": "Fire and security recruitment agency",
+      "keywords_present": 13,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 143,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "A service route needs more than “fire and security experience”.",
+        "Fire detection, electronic security and technical leadership",
+        "Spend less time chasing applicants. More time delivering the work.",
+        "Who needs permanent fire and security engineers?",
+        "Our search for your next fire and security engineer.",
+        "Recruit around the route, not the postcode of the office."
+      ]
+    },
+    "hvac-recruitment": {
+      "primary_keyword": "HVAC recruitment agency",
+      "keywords_present": 15,
+      "faqs": 10,
+      "industry_groups": 8,
+      "role_positions": 24,
+      "description_characters": 152,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Hire the engineer who can work on your equipment.",
+        "HVAC engineer recruitment from junior technician to service manager",
+        "More time serving customers. Less time managing recruitment.",
+        "HVAC employers with different reasons to recruit",
+        "How we help you hire your next HVAC professional.",
+        "Mobile territories and resident positions need different searches."
+      ]
+    },
+    "precision-engineering-recruitment": {
+      "primary_keyword": "Precision engineering recruitment agency",
+      "keywords_present": 14,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 154,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "A CNC job title does not tell you who can prove the next part.",
+        "From first production role to machining leadership",
+        "Keep the workshop productive while we manage recruitment.",
+        "Machining recruitment for the work your customers buy",
+        "Our approach to filling your workshop vacancy.",
+        "A specialist workshop hire is still a daily commute."
+      ]
+    },
+    "building-services-recruitment": {
+      "primary_keyword": "Building services recruitment agency",
+      "keywords_present": 12,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 149,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Hire the person who can move the building project forward.",
+        "Designers, project engineers and the people completing handover",
+        "Give your project team recruitment support from search to offer.",
+        "Building services recruitment for design and delivery organisations",
+        "How we support your next building services appointment.",
+        "Office location and project location are not always the same."
+      ]
+    },
+    "facilities-management-recruitment": {
+      "primary_keyword": "Facilities management recruitment agency",
+      "keywords_present": 13,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 155,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "A facilities hire should take responsibility off your team.",
+        "Facilities careers from helpdesk coordination to estate leadership",
+        "Keep your attention on the estate while we handle the vacancy.",
+        "The employer behind the facilities vacancy matters",
+        "Our recruitment support for your facilities team.",
+        "A portfolio role is more than a list of cities."
+      ]
+    },
+    "fire-safety-recruitment": {
+      "primary_keyword": "Fire safety recruitment agency",
+      "keywords_present": 12,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 154,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Match the responsibility to the person, not just the qualification.",
+        "Assessment, advisory work and senior fire safety accountability",
+        "Get recruitment support while your team concentrates on fire safety.",
+        "Fire safety employers and the responsibilities they retain",
+        "How we support a responsible fire safety appointment.",
+        "Consider inspection geography and report-writing time together."
+      ]
+    },
+    "health-safety-recruitment": {
+      "primary_keyword": "Health and safety recruitment agency",
+      "keywords_present": 14,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 150,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Safety advice has to work where the work happens.",
+        "Safety practitioners, integrated-system specialists and functional leaders",
+        "Spend more time supporting operations, less time managing recruitment.",
+        "Risk environments that call for different safety backgrounds",
+        "How we help strengthen your safety function.",
+        "Multi-site coverage needs time on the ground."
+      ]
+    },
+    "mechanical-engineering-recruitment": {
+      "primary_keyword": "Mechanical engineering recruitment agency",
+      "keywords_present": 11,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 156,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Recruit beyond the CAD model.",
+        "Mechanical design, workshop skill and engineering leadership",
+        "Keep the engineering work moving while we organise the hire.",
+        "Mechanical employers need different kinds of engineering ownership",
+        "Our route from mechanical vacancy to permanent hire.",
+        "Workshop access changes the meaning of a hybrid design role."
+      ]
+    },
+    "electrical-engineering-recruitment": {
+      "primary_keyword": "Electrical engineering recruitment agency",
+      "keywords_present": 11,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 157,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Hire against the electrical system, not a general job title.",
+        "Electrical engineering careers from technician to technical authority",
+        "Let your engineers focus on delivery while we manage recruitment.",
+        "Electrical engineering employers beyond a single market",
+        "How we help recruit the electrical expertise you need.",
+        "Design-office flexibility and commissioning travel attract different candidates."
+      ]
+    },
+    "manufacturing-engineering-recruitment": {
+      "primary_keyword": "Manufacturing recruitment agency",
+      "keywords_present": 14,
+      "faqs": 10,
+      "industry_groups": 6,
+      "role_positions": 24,
+      "description_characters": 150,
+      "links_anchors_assets_components_preserved": true,
+      "headings": [
+        "Hire for the production problem you need solved.",
+        "Manufacturing recruitment from technical support to operational leadership",
+        "Keep production leaders focused on the factory, not the recruitment admin.",
+        "Manufacturing recruitment for different production models",
+        "Our recruitment process for your manufacturing team.",
+        "Process improvement usually needs access to the process."
+      ]
+    }
+  },
+  "pairwise_comparisons": 55,
+  "pairs_by_five_word_overlap": [
+    {
+      "pages": [
+        "facilities-management-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0184
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0182
+    },
+    {
+      "pages": [
+        "fire-safety-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0172
+    },
+    {
+      "pages": [
+        "health-safety-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0167
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0162
+    },
+    {
+      "pages": [
+        "facilities-management-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0157
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "facilities-management-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0156
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0155
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0155
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0154
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0153
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "facilities-management-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0151
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.015
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.015
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0149
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0149
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0144
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0143
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "hvac-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0138
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "building-services-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0138
+    },
+    {
+      "pages": [
+        "fire-safety-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0138
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "building-services-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0137
+    },
+    {
+      "pages": [
+        "mechanical-engineering-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0135
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "facilities-management-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0134
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "facilities-management-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0133
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0132
+    },
+    {
+      "pages": [
+        "facilities-management-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0132
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "building-services-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0131
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0131
+    },
+    {
+      "pages": [
+        "electrical-engineering-recruitment",
+        "manufacturing-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0131
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0128
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0128
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "facilities-management-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0128
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "hvac-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0127
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "precision-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0127
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0127
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0127
+    },
+    {
+      "pages": [
+        "precision-engineering-recruitment",
+        "building-services-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0127
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0126
+    },
+    {
+      "pages": [
+        "fire-safety-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0126
+    },
+    {
+      "pages": [
+        "health-safety-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0126
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0125
+    },
+    {
+      "pages": [
+        "fire-security-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0125
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0124
+    },
+    {
+      "pages": [
+        "facilities-management-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0123
+    },
+    {
+      "pages": [
+        "mechanical-engineering-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0123
+    },
+    {
+      "pages": [
+        "hvac-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0122
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "fire-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0121
+    },
+    {
+      "pages": [
+        "facilities-management-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0121
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0119
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "electrical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0119
+    },
+    {
+      "pages": [
+        "fire-safety-recruitment",
+        "health-safety-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0117
+    },
+    {
+      "pages": [
+        "maintenance-engineering-recruitment",
+        "fire-security-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0115
+    },
+    {
+      "pages": [
+        "health-safety-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0115
+    },
+    {
+      "pages": [
+        "building-services-recruitment",
+        "mechanical-engineering-recruitment"
+      ],
+      "shared_five_word_sequence_jaccard": 0.0114
+    }
+  ],
+  "limitation": "Editorial overlap checks do not prove rankings, indexing or absence of live search cannibalisation."
+}
