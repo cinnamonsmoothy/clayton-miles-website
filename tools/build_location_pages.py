@@ -56,8 +56,15 @@ def build():
             (f'How much does recruitment in {city} cost?', 'The cost depends on the service, role and agreed terms. Permanent placement fees and temporary assignment rates are different. We confirm the relevant fees or rates and payment terms before proceeding.'),
             (f'How do I brief Clayton Miles on a {city} vacancy?', 'Send the job title, responsibilities, sector, work postcode, pay or salary range and preferred start date. Confirm whether you need a permanent hire or temporary cover; for temporary assignments, include the dates and working hours.')
         ]
-        page('locations/' + city.lower(), f'Recruitment Agency {city} | Permanent & Temporary | Clayton Miles', f'Recruitment Agency in {city}',
-             f'Permanent recruitment and temporary staffing in {city}. Explore Clayton Miles specialisms across office support, care, healthcare, hospitality and more.',
+        descriptions = {
+            'London': 'Hire permanent staff or arrange temporary cover in London. Recruitment for office support, healthcare, hospitality and other specialist teams. Discuss your vacancy.',
+            'Manchester': 'Recruit staff for your Manchester team, from office support to engineering and care. Discuss permanent appointments, temporary cover and your hiring timeframe.',
+            'Birmingham': 'Find staff for Birmingham offices, operational sites and specialist teams. Permanent recruitment and temporary staffing tailored to your vacancy and working hours.',
+            'Leeds': 'Build your Leeds team with permanent recruitment or temporary cover. Explore office support, engineering, healthcare and more with Clayton Miles.',
+            'Edinburgh': 'Hiring in Edinburgh? Discuss permanent staff and temporary cover across business support, hospitality, care and other specialist recruitment services.'
+        }
+        page('locations/' + city.lower(), f'Recruitment Agency {city} | Clayton Miles', f'Recruitment Agency in {city}',
+             descriptions[city],
              f'Permanent recruitment and temporary staffing for {city} employers. Find people for your business across our specialist sectors, with a search shaped around your role, working arrangements and timeframe.',
              body, faqs, f'Discuss your {city} vacancy', ('Locations', '/locations'), city=city)
 

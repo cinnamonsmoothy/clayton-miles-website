@@ -243,7 +243,7 @@ def build_location_hub():
         '<strong>Review the shortlist:</strong> assess the experience alongside travel, attendance and start-date expectations.'
     ]), True)
     page('locations', 'UK Recruitment Locations & Areas We Cover | Clayton Miles', 'Recruitment Across the UK',
-         'Explore the areas Clayton Miles serves for permanent recruitment, from London to cities across the UK.',
+         'Explore UK recruitment coverage for permanent hires and temporary staffing. View hiring guides for London, Manchester, Birmingham, Leeds and Edinburgh.',
          'Permanent recruitment and temporary staffing for UK employers across our specialist sectors. Each brief starts with your location, working arrangements and the people your team needs.', body, [
              ('Does covering a city mean you have an office there?', 'No. Service coverage and physical office locations are different. We support employers remotely and do not claim to have an office in every area we serve.'),
              ('Can you recruit for an office-based or hybrid role?', 'Yes. We discuss the work base, required days on site, working hours and travel expectations as part of the brief. A remote recruitment process does not mean the job itself is remote.'),
